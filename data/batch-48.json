@@ -1,0 +1,1172 @@
+{
+ "quotes": [
+  {
+   "id": "b6779",
+   "t": "I am malicious because I am miserable.",
+   "a": "Mary Shelley",
+   "c": "Life",
+   "img": "images/batch-48/b6779.jpg",
+   "source": "Frankenstein"
+  },
+  {
+   "id": "b6780",
+   "t": "Accursed creator! Why did you form a monster so hideous that even you turned from me in disgust?",
+   "a": "Mary Shelley",
+   "c": "Life",
+   "img": "images/batch-48/b6780.jpg",
+   "source": "Frankenstein"
+  },
+  {
+   "id": "b6781",
+   "t": "There is but one solution to the intricate riddle of life; to improve ourselves, and contribute to the happiness of others.",
+   "a": "Mary Shelley",
+   "c": "Happiness",
+   "img": "images/batch-48/b6781.jpg",
+   "source": "The Last Man (1826)"
+  },
+  {
+   "id": "b6782",
+   "t": "Smile at each other, make time for each other in your family.",
+   "a": "Mother Teresa",
+   "c": "Love",
+   "img": "images/batch-48/b6782.jpg",
+   "source": "Nobel Lecture (11 December 1979)"
+  },
+  {
+   "id": "b6783",
+   "t": "I don't want you to give me from your abundance, I want that you give me until it hurts.",
+   "a": "Mother Teresa",
+   "c": "Love",
+   "img": "images/batch-48/b6783.jpg",
+   "source": "Nobel Lecture (11 December 1979)"
+  },
+  {
+   "id": "b6784",
+   "t": "Do not think that love, in order to be genuine, has to be extraordinary. What we need is to love without getting tired.",
+   "a": "Mother Teresa",
+   "c": "Love",
+   "img": "images/batch-48/b6784.jpg",
+   "source": "Heart of Joy (1987)"
+  },
+  {
+   "id": "b6785",
+   "t": "O what can ail thee, knight-at-arms, Alone and palely loitering?",
+   "a": "John Keats",
+   "c": "Love",
+   "img": "images/batch-48/b6785.jpg",
+   "source": "La Belle Dame sans Merci (1819)"
+  },
+  {
+   "id": "b6786",
+   "t": "Ay, in the very temple of Delight Veil'd Melancholy has her sovran shrine",
+   "a": "John Keats",
+   "c": "Life",
+   "img": "images/batch-48/b6786.jpg",
+   "source": "Ode on Melancholy (1819)"
+  },
+  {
+   "id": "b6787",
+   "t": "And gathering swallows twitter in the skies.",
+   "a": "John Keats",
+   "c": "Calm",
+   "img": "images/batch-48/b6787.jpg",
+   "source": "To Autumn (1819)"
+  },
+  {
+   "id": "b6788",
+   "t": "I would trade all of my technology for an afternoon with Socrates.",
+   "a": "Steve Jobs",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6788.jpg",
+   "source": "Newsweek (29 October 2001)"
+  },
+  {
+   "id": "b6789",
+   "t": "The only problem with Microsoft is they just have no taste. They have absolutely no taste.",
+   "a": "Steve Jobs",
+   "c": "Success",
+   "img": "images/batch-48/b6789.jpg",
+   "source": "Triumph of the Nerds (1996)"
+  },
+  {
+   "id": "b6790",
+   "t": "My observation is that the doers are the major thinkers. The people that really create the things that change this industry are both the thinker and doer in one person.",
+   "a": "Steve Jobs",
+   "c": "Action",
+   "img": "images/batch-48/b6790.jpg"
+  },
+  {
+   "id": "b6791",
+   "t": "Love not Pleasure; love God. This is the Everlasting Yea, wherein all contradiction is solved.",
+   "a": "Thomas Carlyle",
+   "c": "Love",
+   "img": "images/batch-48/b6791.jpg",
+   "source": "Sartor Resartus (1833-1834)"
+  },
+  {
+   "id": "b6792",
+   "t": "No man lives without jostling and being jostled; in all ways he has to elbow himself through the world, giving and receiving offence.",
+   "a": "Thomas Carlyle",
+   "c": "Life",
+   "img": "images/batch-48/b6792.jpg",
+   "source": "Sir Walter Scott (1838)"
+  },
+  {
+   "id": "b6793",
+   "t": "The Universe is not dead and demoniacal, a charnel-house with spectres; but godlike, and my Father's!",
+   "a": "Thomas Carlyle",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6793.jpg",
+   "source": "Sartor Resartus (1833-1834)"
+  },
+  {
+   "id": "b6794",
+   "t": "The outcaste is a by-product of the caste system. There will be outcastes as long as there are castes. Nothing can emancipate the outcaste except the destruction of the caste system.",
+   "a": "B.R. Ambedkar",
+   "c": "Courage",
+   "img": "images/batch-48/b6794.jpg",
+   "source": "Annihilation of Caste (1936)"
+  },
+  {
+   "id": "b6795",
+   "t": "Equality may be a fiction, but nonetheless one must accept it as the governing principle.",
+   "a": "B.R. Ambedkar",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6795.jpg",
+   "source": "Annihilation of Caste (1936)"
+  },
+  {
+   "id": "b6796",
+   "t": "Ultimately, the sovereignty of scriptures of all religions must come to an end, if you want to have a united, integrated modern India.",
+   "a": "B.R. Ambedkar",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6796.jpg",
+   "source": "Constituent Assembly speech (25 November 1949)"
+  },
+  {
+   "id": "b6797",
+   "t": "A lily or a rose never pretends, and its beauty is that it is what it is.",
+   "a": "Jiddu Krishnamurti",
+   "c": "Life",
+   "img": "images/batch-48/b6797.jpg",
+   "source": "Talk at Ojai (1983)"
+  },
+  {
+   "id": "b6798",
+   "t": "Fear is the destructive energy in man. It withers the mind, it distorts thought, it leads to all kinds of extraordinarily clever and subtle theories, absurd superstitions, dogmas, and beliefs.",
+   "a": "Jiddu Krishnamurti",
+   "c": "Courage",
+   "img": "images/batch-48/b6798.jpg",
+   "source": "Freedom from the Known (1969)"
+  },
+  {
+   "id": "b6799",
+   "t": "The demand to be safe in relationship inevitably breeds sorrow and fear. This seeking for security is inviting insecurity.",
+   "a": "Jiddu Krishnamurti",
+   "c": "Love",
+   "img": "images/batch-48/b6799.jpg",
+   "source": "Freedom from the Known (1969)"
+  },
+  {
+   "id": "b6800",
+   "t": "The recipe for perpetual ignorance is: Be satisfied with your opinions and content with your knowledge.",
+   "a": "Elbert Hubbard",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6800.jpg",
+   "source": "Contemplations (1902)"
+  },
+  {
+   "id": "b6801",
+   "t": "The mintage of wisdom is to know that rest is rust, and that real life is in love, laughter and work.",
+   "a": "Elbert Hubbard",
+   "c": "Life",
+   "img": "images/batch-48/b6801.jpg",
+   "source": "Little Journeys to the Homes of the Great (1916)"
+  },
+  {
+   "id": "b6802",
+   "t": "Cultivate only the habits that you are willing should master you.",
+   "a": "Elbert Hubbard",
+   "c": "Habits",
+   "img": "images/batch-48/b6802.jpg"
+  },
+  {
+   "id": "b6803",
+   "t": "Were it left to me to decide whether we should have a government without newspapers, or newspapers without a government, I should not hesitate a moment to prefer the latter.",
+   "a": "Thomas Jefferson",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6803.jpg",
+   "source": "Letter to Edward Carrington (16 January 1787)"
+  },
+  {
+   "id": "b6804",
+   "t": "Our liberty depends on the freedom of the press, and that cannot be limited without being lost.",
+   "a": "Thomas Jefferson",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6804.jpg",
+   "source": "Letter to James Currie (28 January 1786)"
+  },
+  {
+   "id": "b6805",
+   "t": "Laws and institutions must go hand in hand with the progress of the human mind.",
+   "a": "Thomas Jefferson",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6805.jpg",
+   "source": "Letter to Samuel Kercheval (12 July 1816)"
+  },
+  {
+   "id": "b6806",
+   "t": "Although Bertha Young was thirty she still had moments like this when she wanted to run instead of walk, to take dancing steps on and off the pavement, to bowl a hoop, to throw something up in the air and catch it again, or to stand still and laugh at — nothing — at nothing, simply.",
+   "a": "Katherine Mansfield",
+   "c": "Happiness",
+   "img": "images/batch-48/b6806.jpg",
+   "source": "Bliss (1918)"
+  },
+  {
+   "id": "b6807",
+   "t": "Miss Brill put up her hand and touched her fur. Dear little thing! It was nice to feel it again.",
+   "a": "Katherine Mansfield",
+   "c": "Life",
+   "img": "images/batch-48/b6807.jpg",
+   "source": "Miss Brill (1920)"
+  },
+  {
+   "id": "b6808",
+   "t": "And the perfect afternoon slowly ripened, slowly faded, slowly its petals closed.",
+   "a": "Katherine Mansfield",
+   "c": "Calm",
+   "img": "images/batch-48/b6808.jpg",
+   "source": "The Garden Party (1922)"
+  },
+  {
+   "id": "b6809",
+   "t": "Love yields to business. If you seek a way out of love, be busy; you'll be safe then.",
+   "a": "Ovid",
+   "c": "Love",
+   "img": "images/batch-48/b6809.jpg",
+   "source": "Remedia Amoris"
+  },
+  {
+   "id": "b6810",
+   "t": "Let the man who does not wish to be idle fall in love!",
+   "a": "Ovid",
+   "c": "Action",
+   "img": "images/batch-48/b6810.jpg",
+   "source": "Amores"
+  },
+  {
+   "id": "b6811",
+   "t": "Water belongs to us all. Nature did not make the sun one person's property, nor air, nor water, cool and clear.",
+   "a": "Ovid",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6811.jpg",
+   "source": "Metamorphoses"
+  },
+  {
+   "id": "b6812",
+   "t": "I sometimes have a queer feeling with regard to you—especially when you are near me, as now: it is as if I had a string somewhere under my left ribs, tightly and inextricably knotted to a similar string situated in the corresponding quarter of your little frame.",
+   "a": "Charlotte Brontë",
+   "c": "Love",
+   "img": "images/batch-48/b6812.jpg",
+   "source": "Jane Eyre"
+  },
+  {
+   "id": "b6813",
+   "t": "Every atom of your flesh is as dear to me as my own: in pain and sickness it would still be dear.",
+   "a": "Charlotte Brontë",
+   "c": "Love",
+   "img": "images/batch-48/b6813.jpg",
+   "source": "Jane Eyre"
+  },
+  {
+   "id": "b6814",
+   "t": "I know what it is to live entirely for and with what I love best on earth.",
+   "a": "Charlotte Brontë",
+   "c": "Happiness",
+   "img": "images/batch-48/b6814.jpg",
+   "source": "Jane Eyre"
+  },
+  {
+   "id": "b6815",
+   "t": "The limits of tyrants are prescribed by the endurance of those whom they oppress.",
+   "a": "Frederick Douglass",
+   "c": "Courage",
+   "img": "images/batch-48/b6815.jpg",
+   "source": "West India Emancipation (1857)"
+  },
+  {
+   "id": "b6816",
+   "t": "Education means emancipation. It means light and liberty. It means the uplifting of the soul of man into the glorious light of truth, the light by which men can only be made free.",
+   "a": "Frederick Douglass",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6816.jpg",
+   "source": "The Blessings of Liberty and Education (1894)"
+  },
+  {
+   "id": "b6817",
+   "t": "Men may not get all they pay for in this world, but they must certainly pay for all they get.",
+   "a": "Frederick Douglass",
+   "c": "Success",
+   "img": "images/batch-48/b6817.jpg",
+   "source": "West India Emancipation (1857)"
+  },
+  {
+   "id": "b6818",
+   "t": "I am larger, better than I thought; I did not know I held so much goodness.",
+   "a": "Walt Whitman",
+   "c": "Life",
+   "img": "images/batch-48/b6818.jpg",
+   "source": "Song of the Open Road, Leaves of Grass"
+  },
+  {
+   "id": "b6819",
+   "t": "All truths wait in all things.",
+   "a": "Walt Whitman",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6819.jpg",
+   "source": "Song of Myself, Leaves of Grass"
+  },
+  {
+   "id": "b6820",
+   "t": "I hear America singing, the varied carols I hear.",
+   "a": "Walt Whitman",
+   "c": "Happiness",
+   "img": "images/batch-48/b6820.jpg",
+   "source": "I Hear America Singing, Leaves of Grass"
+  },
+  {
+   "id": "b6821",
+   "t": "It is not enough to acquire wisdom; it is necessary to employ it.",
+   "a": "Cicero",
+   "c": "Action",
+   "img": "images/batch-48/b6821.jpg",
+   "source": "De Finibus"
+  },
+  {
+   "id": "b6822",
+   "t": "The first duty of a man is the seeking after and the investigation of truth.",
+   "a": "Cicero",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6822.jpg",
+   "source": "De Officiis"
+  },
+  {
+   "id": "b6823",
+   "t": "Constant practice devoted to one subject often prevails over both ability and skill.",
+   "a": "Cicero",
+   "c": "Habits",
+   "img": "images/batch-48/b6823.jpg",
+   "source": "Pro Balbo"
+  },
+  {
+   "id": "b6824",
+   "t": "I love people. I love my family, my children … but inside myself is a place where I live all alone and that's where you renew your springs that never dry up.",
+   "a": "Pearl Buck",
+   "c": "Life",
+   "img": "images/batch-48/b6824.jpg",
+   "source": "The New York Post (1959)"
+  },
+  {
+   "id": "b6825",
+   "t": "Ah well, perhaps one has to be very old before one learns how to be amused rather than shocked.",
+   "a": "Pearl Buck",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6825.jpg",
+   "source": "China, Past and Present (1972)"
+  },
+  {
+   "id": "b6826",
+   "t": "To eat bread without hope is still slowly to starve to death.",
+   "a": "Pearl Buck",
+   "c": "Life",
+   "img": "images/batch-48/b6826.jpg",
+   "source": "To My Daughters, With Love (1967)"
+  },
+  {
+   "id": "b6827",
+   "t": "Nothing ever happened in the past; it happened in the Now. Nothing will ever happen in the future; it will happen in the Now.",
+   "a": "Eckhart Tolle",
+   "c": "Calm",
+   "img": "images/batch-48/b6827.jpg",
+   "source": "The Power of Now (1997)"
+  },
+  {
+   "id": "b6828",
+   "t": "If you get the inside right, the outside will fall into place.",
+   "a": "Eckhart Tolle",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6828.jpg",
+   "source": "The Power of Now (1997)"
+  },
+  {
+   "id": "b6829",
+   "t": "You cannot be both unhappy and fully present in the Now.",
+   "a": "Eckhart Tolle",
+   "c": "Happiness",
+   "img": "images/batch-48/b6829.jpg",
+   "source": "The Power of Now (1997)"
+  },
+  {
+   "id": "b6830",
+   "t": "Perhaps the feelings that we experience when we are in love represent a normal state. Being in love shows a person who he should be.",
+   "a": "Anton Chekhov",
+   "c": "Love",
+   "img": "images/batch-48/b6830.jpg",
+   "source": "Letter to Alexei Suvorin (1888)"
+  },
+  {
+   "id": "b6831",
+   "t": "The sea has neither meaning nor pity.",
+   "a": "Anton Chekhov",
+   "c": "Life",
+   "img": "images/batch-48/b6831.jpg",
+   "source": "Gusev (1890)"
+  },
+  {
+   "id": "b6832",
+   "t": "Only during hard times do people come to understand how difficult it is to be master of their feelings and thoughts.",
+   "a": "Anton Chekhov",
+   "c": "Calm",
+   "img": "images/batch-48/b6832.jpg",
+   "source": "Misfortune (1886)"
+  },
+  {
+   "id": "b6833",
+   "t": "Leadership is not a matter of ordering people around but of first taking action yourself. By initiating action yourself, you will win others' trust, and they, in turn, will take action.",
+   "a": "Daisaku Ikeda",
+   "c": "Action",
+   "img": "images/batch-48/b6833.jpg",
+   "source": "Faith into Action (1999)"
+  },
+  {
+   "id": "b6834",
+   "t": "I hope that you will always speak the truth boldly, saying what needs to be said no matter whom you're addressing. When it comes to championing a just cause, you must never be cowardly, never fawn, never try to curry favor.",
+   "a": "Daisaku Ikeda",
+   "c": "Courage",
+   "img": "images/batch-48/b6834.jpg",
+   "source": "Faith into Action (1999)"
+  },
+  {
+   "id": "b6835",
+   "t": "Life passes by in an instant. In the twinkling of an eye, we grow old.",
+   "a": "Daisaku Ikeda",
+   "c": "Life",
+   "img": "images/batch-48/b6835.jpg",
+   "source": "Faith into Action (1999)"
+  },
+  {
+   "id": "b6836",
+   "t": "Only a man who knows what it is like to be defeated can reach down to the bottom of his soul and come up with the extra ounce of power it takes to win when the match is even.",
+   "a": "Muhammad Ali",
+   "c": "Courage",
+   "img": "images/batch-48/b6836.jpg"
+  },
+  {
+   "id": "b6837",
+   "t": "Spirituality is recognizing the divine light that is within us all. It doesn't belong to any particular religion; it belongs to everyone.",
+   "a": "Muhammad Ali",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6837.jpg",
+   "source": "The Soul of a Butterfly (2004)"
+  },
+  {
+   "id": "b6838",
+   "t": "I set out on a journey of love, seeking truth, peace and understanding. I am still learning.",
+   "a": "Muhammad Ali",
+   "c": "Life",
+   "img": "images/batch-48/b6838.jpg",
+   "source": "The Soul of a Butterfly (2004)"
+  },
+  {
+   "id": "b6839",
+   "t": "You are what you are and where you are because of what has gone into your mind. You can change what you are and where you are by changing what goes into your mind.",
+   "a": "Zig Ziglar",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6839.jpg",
+   "source": "The Secrets of Closing the Sale (1984)"
+  },
+  {
+   "id": "b6840",
+   "t": "I hope to see my Pilot face to face when I have crossed the bar.",
+   "a": "Alfred Tennyson",
+   "c": "Life",
+   "img": "images/batch-48/b6840.jpg",
+   "source": "Crossing the Bar (1889)"
+  },
+  {
+   "id": "b6841",
+   "t": "To invent, you need a good imagination and a pile of junk.",
+   "a": "Thomas Edison",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6841.jpg"
+  },
+  {
+   "id": "b6842",
+   "t": "If you really want to do something, you'll find a way. If you don't, you'll find an excuse.",
+   "a": "Jim Rohn",
+   "c": "Action",
+   "img": "images/batch-48/b6842.jpg"
+  },
+  {
+   "id": "b6843",
+   "t": "I have no dress except the one I wear every day. If you are going to be kind enough to give me one, please let it be practical and dark so that I can put it on afterwards to go to the laboratory.",
+   "a": "Marie Curie",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6843.jpg",
+   "source": "Madame Curie: A Biography (1937)"
+  },
+  {
+   "id": "b6844",
+   "t": "If you aren't willing to own a stock for 10 years, don't even think about owning it for 10 minutes.",
+   "a": "Warren Buffett",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6844.jpg",
+   "source": "Berkshire Hathaway letter to shareholders (1996)"
+  },
+  {
+   "id": "b6845",
+   "t": "I heard a definition once: Happiness is health and a short memory! I wish I'd invented it, because it is very true.",
+   "a": "Audrey Hepburn",
+   "c": "Happiness",
+   "img": "images/batch-48/b6845.jpg"
+  },
+  {
+   "id": "b6846",
+   "t": "Laughter is the tonic, the relief, the surcease for pain.",
+   "a": "Charlie Chaplin",
+   "c": "Happiness",
+   "img": "images/batch-48/b6846.jpg",
+   "source": "Mr. Chaplin Answers His Critics, The New York Times (1940)"
+  },
+  {
+   "id": "b6847",
+   "t": "Don't be afraid to give your best to what seemingly are small jobs. Every time you conquer one it makes you that much stronger. If you do the little jobs well, the big ones will tend to take care of themselves.",
+   "a": "Dale Carnegie",
+   "c": "Success",
+   "img": "images/batch-48/b6847.jpg"
+  },
+  {
+   "id": "b6848",
+   "t": "There is no excellent beauty that hath not some strangeness in the proportion.",
+   "a": "Francis Bacon",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6848.jpg",
+   "source": "Essays, Of Beauty (1625)"
+  },
+  {
+   "id": "b6849",
+   "t": "Integrity without knowledge is weak and useless, and knowledge without integrity is dangerous and dreadful.",
+   "a": "Samuel Johnson",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6849.jpg",
+   "source": "The History of Rasselas, Prince of Abissinia (1759)"
+  },
+  {
+   "id": "b6850",
+   "t": "Experience taught me a few things. One is to listen to your gut, no matter how good something sounds on paper.",
+   "a": "Donald Trump",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6850.jpg",
+   "source": "Trump: The Art of the Deal (1987)"
+  },
+  {
+   "id": "b6851",
+   "t": "Ships that pass in the night, and speak each other in passing, only a signal shown and a distant voice in the darkness; so on the ocean of life we pass and speak one another, only a look and a voice, then darkness again and a silence.",
+   "a": "Henry Wadsworth Longfellow",
+   "c": "Life",
+   "img": "images/batch-48/b6851.jpg",
+   "source": "Tales of a Wayside Inn, The Theologian's Tale: Elizabeth (1863)"
+  },
+  {
+   "id": "b6852",
+   "t": "Teach me to feel another's woe, to hide the fault I see; that mercy I to others show, that mercy show to me.",
+   "a": "Alexander Pope",
+   "c": "Love",
+   "img": "images/batch-48/b6852.jpg",
+   "source": "The Universal Prayer (1738)"
+  },
+  {
+   "id": "b6853",
+   "t": "Be a philosopher; but, amidst all your philosophy, be still a man.",
+   "a": "David Hume",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6853.jpg",
+   "source": "An Enquiry Concerning Human Understanding (1748)"
+  },
+  {
+   "id": "b6854",
+   "t": "People are capable, at any time in their lives, of doing what they dream of.",
+   "a": "Paulo Coelho",
+   "c": "Courage",
+   "img": "images/batch-48/b6854.jpg",
+   "source": "The Alchemist (1988)"
+  },
+  {
+   "id": "b6855",
+   "t": "Differences of habit and language are nothing at all if our aims are identical and our hearts are open.",
+   "a": "J.K. Rowling",
+   "c": "Friendship",
+   "img": "images/batch-48/b6855.jpg",
+   "source": "Harry Potter and the Goblet of Fire (2000)"
+  },
+  {
+   "id": "b6856",
+   "t": "If there is anyone out there who still doubts that America is a place where all things are possible, who still wonders if the dream of our founders is alive in our time, who still questions the power of our democracy, tonight is your answer.",
+   "a": "Barack Obama",
+   "c": "Courage",
+   "img": "images/batch-48/b6856.jpg",
+   "source": "Election night victory speech, Chicago (2008)"
+  },
+  {
+   "id": "b6857",
+   "t": "I've always been a fighter and I've always fought through things my whole life.",
+   "a": "Serena Williams",
+   "c": "Courage",
+   "img": "images/batch-48/b6857.jpg"
+  },
+  {
+   "id": "b6858",
+   "t": "Businesses need to go beyond the interest of their companies to the communities they serve.",
+   "a": "Ratan Tata",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6858.jpg"
+  },
+  {
+   "id": "b6859",
+   "t": "If a machine is expected to be infallible, it cannot also be intelligent.",
+   "a": "Alan Turing",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6859.jpg",
+   "source": "Lecture on the Automatic Computing Engine, London Mathematical Society (1947)"
+  },
+  {
+   "id": "b6860",
+   "t": "His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead.",
+   "a": "James Joyce",
+   "c": "Life",
+   "img": "images/batch-48/b6860.jpg",
+   "source": "The Dead, Dubliners (1914)"
+  },
+  {
+   "id": "b6861",
+   "t": "Thoughts without content are empty, intuitions without concepts are blind.",
+   "a": "Immanuel Kant",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6861.jpg",
+   "source": "Critique of Pure Reason (1781)"
+  },
+  {
+   "id": "b6862",
+   "t": "Society is produced by our wants, and government by our wickedness; the former promotes our happiness positively by uniting our affections, the latter negatively by restraining our vices.",
+   "a": "Thomas Paine",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6862.jpg",
+   "source": "Common Sense (1776)"
+  },
+  {
+   "id": "b6863",
+   "t": "To a mind that is still, the entire universe surrenders.",
+   "a": "Zhuangzi",
+   "c": "Calm",
+   "img": "images/batch-48/b6863.jpg",
+   "source": "The Book of Zhuangzi"
+  },
+  {
+   "id": "b6864",
+   "t": "No art or learning is to be pursued halfheartedly.",
+   "a": "Murasaki Shikibu",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6864.jpg",
+   "source": "The Tale of Genji"
+  },
+  {
+   "id": "b6865",
+   "t": "Nothing can ever happen twice.",
+   "a": "Wisława Szymborska",
+   "c": "Life",
+   "img": "images/batch-48/b6865.jpg",
+   "source": "Nothing Twice"
+  },
+  {
+   "id": "b6866",
+   "t": "We abuse land because we regard it as a commodity belonging to us. When we see land as a community to which we belong, we may begin to use it with love and respect.",
+   "a": "Aldo Leopold",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6866.jpg",
+   "source": "A Sand County Almanac"
+  },
+  {
+   "id": "b6867",
+   "t": "Sometimes you wake up. Sometimes the fall kills you. And sometimes, when you fall, you fly.",
+   "a": "Neil Gaiman",
+   "c": "Courage",
+   "img": "images/batch-48/b6867.jpg",
+   "source": "The Sandman: Fables and Reflections"
+  },
+  {
+   "id": "b6868",
+   "t": "The past is never dead. It's not even past.",
+   "a": "William Faulkner",
+   "c": "Life",
+   "img": "images/batch-48/b6868.jpg",
+   "source": "Requiem for a Nun"
+  },
+  {
+   "id": "b6869",
+   "t": "Another world is not only possible, she is on her way. On a quiet day, I can hear her breathing.",
+   "a": "Arundhati Roy",
+   "c": "Courage",
+   "img": "images/batch-48/b6869.jpg",
+   "source": "Confronting Empire"
+  },
+  {
+   "id": "b6870",
+   "t": "That's the thing about books. They let you travel without moving your feet.",
+   "a": "Jhumpa Lahiri",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6870.jpg",
+   "source": "The Namesake"
+  },
+  {
+   "id": "b6871",
+   "t": "The bullet was the means of the physical subjugation. Language was the means of the spiritual subjugation.",
+   "a": "Ngũgĩ wa Thiong'o",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6871.jpg",
+   "source": "Decolonising the Mind"
+  },
+  {
+   "id": "b6872",
+   "t": "The only people for me are the mad ones, the ones who are mad to live, mad to talk, mad to be saved, desirous of everything at the same time, the ones who never yawn or say a commonplace thing, but burn, burn, burn like fabulous yellow roman candles exploding like spiders across the stars and in the middle you see the blue centerlight pop and everybody goes \"Awww!\"",
+   "a": "Jack Kerouac",
+   "c": "Life",
+   "img": "images/batch-48/b6872.jpg",
+   "source": "On the Road"
+  },
+  {
+   "id": "b6873",
+   "t": "You can't be neutral on a moving train.",
+   "a": "Howard Zinn",
+   "c": "Courage",
+   "img": "images/batch-48/b6873.jpg",
+   "source": "You Can't Be Neutral on a Moving Train"
+  },
+  {
+   "id": "b6874",
+   "t": "In a room where people unanimously maintain a conspiracy of silence, one word of truth sounds like a pistol shot.",
+   "a": "Czesław Miłosz",
+   "c": "Courage",
+   "img": "images/batch-48/b6874.jpg",
+   "source": "Nobel Lecture (1980)"
+  },
+  {
+   "id": "b6875",
+   "t": "The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next.",
+   "a": "Ursula K. Le Guin",
+   "c": "Life",
+   "img": "images/batch-48/b6875.jpg",
+   "source": "The Left Hand of Darkness"
+  },
+  {
+   "id": "b6876",
+   "t": "Attention is the beginning of devotion.",
+   "a": "Mary Oliver",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6876.jpg",
+   "source": "Upstream"
+  },
+  {
+   "id": "b6877",
+   "t": "A wise man gets more use from his enemies than a fool from his friends.",
+   "a": "Baltasar Gracian",
+   "c": "Wisdom",
+   "img": "images/batch-48/b6877.jpg",
+   "source": "The Art of Worldly Wisdom"
+  },
+  {
+   "id": "b6878",
+   "t": "Absolutely unmixed attention is prayer.",
+   "a": "Simone Weil",
+   "c": "Calm",
+   "img": "images/batch-48/b6878.jpg",
+   "source": "Gravity and Grace"
+  }
+ ],
+ "authors": {
+  "Alan Turing": {
+   "born": "1912",
+   "died": "1954",
+   "role": "Mathematician",
+   "bio": "English mathematician and father of computer science; cracked the Enigma code in WWII.",
+   "credit": "Elliott & Fry, Public domain"
+  },
+  "Aldo Leopold": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "American ecologist and conservationist (1887–1948); author of A Sand County Almanac.",
+   "credit": ""
+  },
+  "Alexander Pope": {
+   "born": "1688",
+   "died": "1744",
+   "role": "Poet",
+   "bio": "English poet and master of the heroic couplet. His works include An Essay on Criticism, The Rape of the Lock and An Essay on Man, along with celebrated translations of Homer."
+  },
+  "Alfred Tennyson": {
+   "born": "1809",
+   "died": "1892",
+   "role": "Poet",
+   "bio": "English Poet Laureate; author of In Memoriam and Ulysses.",
+   "credit": "Francis Job Short, Public domain"
+  },
+  "Anton Chekhov": {
+   "born": "1860",
+   "died": "1904",
+   "role": "Playwright and story writer",
+   "bio": "Anton Chekhov was a Russian playwright and master of the short story, a practising doctor who wrote The Cherry Orchard, Uncle Vanya and hundreds of stories. His restrained, humane art reshaped both the theatre and short fiction of the 20th century."
+  },
+  "Arundhati Roy": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "Indian writer and activist (born 1961); Booker Prize winner for The God of Small Things.",
+   "credit": ""
+  },
+  "Audrey Hepburn": {
+   "born": "1929",
+   "died": "1993",
+   "role": "Actress and humanitarian",
+   "bio": "Audrey Hepburn was a British actress and humanitarian celebrated for films such as Roman Holiday, Breakfast at Tiffany's and My Fair Lady. In later life she devoted herself to UNICEF, serving as a Goodwill Ambassador in some of the world's poorest regions."
+  },
+  "B.R. Ambedkar": {
+   "born": "1891",
+   "died": "1956",
+   "role": "Social reformer",
+   "bio": "Indian jurist and social reformer who chaired the drafting of India's Constitution and campaigned against caste discrimination.",
+   "credit": "Rajasekharan Parameswaran, CC BY-SA 4.0"
+  },
+  "Baltasar Gracian": {
+   "born": "1601",
+   "died": "1658",
+   "role": "Writer & Jesuit Priest",
+   "bio": "Spanish Jesuit and baroque prose writer. His The Art of Worldly Wisdom (1647), a collection of 300 maxims on prudence and success, has influenced readers from Schopenhauer to modern executives."
+  },
+  "Barack Obama": {
+   "born": "1961",
+   "role": "U.S. President",
+   "bio": "44th president of the United States (2009-2017), the first African American to hold the office; Nobel Peace Prize 2009.",
+   "credit": "Pete Souza, Public domain"
+  },
+  "Charlie Chaplin": {
+   "born": "1889",
+   "died": "1977",
+   "role": "Comic actor and filmmaker",
+   "bio": "Charlie Chaplin was an English comic actor and filmmaker whose Little Tramp became a global icon of silent cinema. He co-founded United Artists and wrote, directed and starred in classics including City Lights, Modern Times and The Great Dictator."
+  },
+  "Charlotte Brontë": {
+   "born": "1816",
+   "died": "1855",
+   "role": "Novelist",
+   "bio": "English novelist, author of Jane Eyre.",
+   "credit": "Alonzo Chappel, Public domain (File: File:Charlotte Bronte by Alonzo Chappel.jpg)"
+  },
+  "Cicero": {
+   "born": "106 BC",
+   "died": "43 BC",
+   "role": "Statesman and orator",
+   "bio": "Marcus Tullius Cicero was a Roman statesman, lawyer and orator considered the master of Latin prose. His speeches, letters and philosophical works, including On Friendship, transmitted Greek philosophy to the Roman world.",
+   "credit": "José Luiz, CC BY-SA 4.0"
+  },
+  "Czesław Miłosz": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "Polish poet and essayist (1911–2004); Nobel Prize in Literature, 1980.",
+   "credit": ""
+  },
+  "Daisaku Ikeda": {
+   "bio": "Daisaku Ikeda was a Japanese Buddhist philosopher, educator and peace activist who led the Soka Gakkai lay Buddhist movement and founded Soka University. He wrote extensively on Buddhism, dialogue and peace.",
+   "born": "1928",
+   "died": "2023",
+   "role": "Japanese Buddhist philosopher"
+  },
+  "Dale Carnegie": {
+   "bio": "Dale Carnegie was an American writer and lecturer on self-improvement and public speaking. His book How to Win Friends and Influence People (1936) became one of the best-selling books of all time.",
+   "born": "1888",
+   "died": "1955",
+   "role": "American author and lecturer"
+  },
+  "David Hume": {
+   "born": "1711",
+   "died": "1776",
+   "role": "Philosopher",
+   "bio": "David Hume was a Scottish Enlightenment philosopher, historian and economist, best known for A Treatise of Human Nature and An Enquiry Concerning Human Understanding. His scepticism about causation, miracles and the self profoundly influenced Western philosophy."
+  },
+  "Donald Trump": {
+   "bio": "Donald Trump is an American businessman and television personality who served as the 45th President of the United States (2017–2021) and was elected again as the 47th President in 2024. Before politics he built a real-estate business and hosted the reality show The Apprentice.",
+   "born": "1946",
+   "role": "American president and businessman"
+  },
+  "Eckhart Tolle": {
+   "bio": "Eckhart Tolle is a German-born spiritual teacher living in Canada, author of The Power of Now (1997) and A New Earth (2005), books on presence and the ego that became international bestsellers.",
+   "born": "1948",
+   "role": "Spiritual teacher and author"
+  },
+  "Elbert Hubbard": {
+   "bio": "Elbert Hubbard was an American writer, publisher and philosopher who founded the Roycroft arts-and-crafts community. His essay \"A Message to Garcia\" (1899) was one of the most widely reprinted works of its era; he died in the sinking of the Lusitania.",
+   "born": "1856",
+   "died": "1915",
+   "role": "American writer and publisher"
+  },
+  "Francis Bacon": {
+   "born": "1561",
+   "died": "1626",
+   "role": "Philosopher and statesman",
+   "bio": "Francis Bacon was an English philosopher, statesman and essayist who championed the empirical method of inquiry. His Essays and his plan for the reform of learning in the Novum Organum helped lay the groundwork of modern science."
+  },
+  "Frederick Douglass": {
+   "born": "1818",
+   "died": "1895",
+   "role": "Abolitionist, writer",
+   "bio": "American abolitionist and writer who escaped slavery and became a leading voice against it.",
+   "credit": "unattributed, Public domain"
+  },
+  "Henry Wadsworth Longfellow": {
+   "bio": "Henry Wadsworth Longfellow was an American poet and educator, among the most popular poets of his century. He wrote Paul Revere's Ride, The Song of Hiawatha and Evangeline, and produced the first American translation of Dante's Divine Comedy.",
+   "born": "1807",
+   "died": "1882",
+   "role": "Poet"
+  },
+  "Howard Zinn": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "American historian and activist (1922–2010); author of A People's History of the United States.",
+   "credit": ""
+  },
+  "Immanuel Kant": {
+   "born": "1724",
+   "died": "1804",
+   "role": "Philosopher",
+   "bio": "Immanuel Kant was a German philosopher whose Critique of Pure Reason reshaped modern philosophy by examining the limits of human knowledge. His moral philosophy grounded duty in reason and human dignity, and his essays championed enlightenment and perpetual peace.",
+   "credit": "J. L. Raab, after a painting by Döbler, Public domain"
+  },
+  "J.K. Rowling": {
+   "born": "1965",
+   "role": "Author",
+   "bio": "British author (1965– ), creator of Harry Potter.",
+   "credit": "Daniel Ogren, CC BY 2.0"
+  },
+  "Jack Kerouac": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "American novelist and poet (1922–1969), a leading figure of the Beat Generation.",
+   "credit": ""
+  },
+  "James Joyce": {
+   "born": "1882",
+   "died": "1941",
+   "role": "Writer",
+   "bio": "Irish novelist, author of Ulysses, a landmark of modernist literature.",
+   "credit": "Alex Ehrenzweig, Public domain"
+  },
+  "Jhumpa Lahiri": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "British-American author (born 1967); Pulitzer Prize winner for Interpreter of Maladies.",
+   "credit": ""
+  },
+  "Jiddu Krishnamurti": {
+   "born": "1895",
+   "died": "1986",
+   "role": "Philosopher",
+   "bio": "Indian philosopher and speaker on the nature of mind, meditation, and human freedom; rejected all guru roles.",
+   "credit": "Albert Witzel, Public domain"
+  },
+  "Jim Rohn": {
+   "bio": "Emanuel James Rohn, known as Jim Rohn, was an American entrepreneur and motivational speaker whose seminars and books on personal development influenced a generation of speakers, including Tony Robbins.",
+   "born": "1930",
+   "died": "2009",
+   "role": "Motivational speaker and author"
+  },
+  "John Keats": {
+   "born": "1795",
+   "died": "1821",
+   "role": "Poet",
+   "bio": "English Romantic poet of the great Odes, including Ode to a Nightingale.",
+   "credit": "William Hilton, Public domain"
+  },
+  "Katherine Mansfield": {
+   "born": "1888",
+   "died": "1923",
+   "role": "Writer",
+   "bio": "New Zealand modernist short-story writer, a leading figure of early 20th-century literature alongside Joyce and Woolf.",
+   "credit": "Archives New Zealand from New Zealand, CC BY-SA 2.0"
+  },
+  "Marie Curie": {
+   "born": "1867",
+   "died": "1934",
+   "role": "Physicist and chemist",
+   "bio": "Marie Curie was a Polish-born physicist and chemist who pioneered the study of radioactivity, a term she coined. She remains the only person to win Nobel Prizes in two different sciences — Physics in 1903 and Chemistry in 1911 — and died of illness caused by her long exposure to radiation."
+  },
+  "Mary Oliver": {
+   "bio": "American poet (1935–2019) who won the Pulitzer Prize in 1984 and the National Book Award in 1992, known for her nature poetry."
+  },
+  "Mary Shelley": {
+   "born": "1797",
+   "died": "1851",
+   "role": "Writer",
+   "bio": "English novelist, author of Frankenstein, a founding work of science fiction.",
+   "credit": "Richard Rothwell, Public domain"
+  },
+  "Mother Teresa": {
+   "born": "1910",
+   "died": "1997",
+   "role": "Catholic nun and missionary",
+   "bio": "Albanian-Indian Catholic nun who founded the Missionaries of Charity in Kolkata; Nobel Peace Prize laureate (1979).",
+   "credit": "John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA, CC BY-SA 2.0"
+  },
+  "Muhammad Ali": {
+   "born": "1942",
+   "died": "2016",
+   "role": "Boxer",
+   "bio": "American heavyweight boxing champion and cultural icon known as much for his activism as his titles.",
+   "credit": "Ira Rosenberg, Public domain"
+  },
+  "Murasaki Shikibu": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "Japanese novelist, poet and lady-in-waiting at the Heian imperial court (c. 973–c. 1014); author of The Tale of Genji.",
+   "credit": ""
+  },
+  "Neil Gaiman": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "English author (born 1960) of The Sandman, American Gods and Coraline.",
+   "credit": ""
+  },
+  "Ngũgĩ wa Thiong'o": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "Kenyan novelist and postcolonial theorist (1938–2025); author of Decolonising the Mind.",
+   "credit": ""
+  },
+  "Ovid": {
+   "born": "43 BC",
+   "died": "17",
+   "role": "Poet",
+   "bio": "Ovid was a Roman poet celebrated for the Metamorphoses, a vast narrative poem of mythological transformations. Exiled by the emperor Augustus to the Black Sea coast, he spent his last decade writing poems of lament and endurance."
+  },
+  "Paulo Coelho": {
+   "born": "1947",
+   "role": "Novelist",
+   "bio": "Brazilian lyricist and novelist whose novel The Alchemist became one of the best-selling books in history, translated into dozens of languages. His fables about following one's dreams have inspired readers on every continent."
+  },
+  "Pearl Buck": {
+   "bio": "Pearl S. Buck was an American writer who spent much of her early life in China, where her parents were missionaries. Her novel The Good Earth won the Pulitzer Prize, and she received the Nobel Prize in Literature in 1938.",
+   "born": "1892",
+   "died": "1973",
+   "role": "Writer"
+  },
+  "Ratan Tata": {
+   "born": "1937",
+   "died": "2024",
+   "role": "Industrialist, chairman emeritus of Tata Sons",
+   "bio": "Chairman of Tata Sons for more than two decades, Ratan Tata transformed the Tata group into a global conglomerate with acquisitions such as Tetley, Corus and Jaguar Land Rover. Revered in India for his integrity and philanthropy, he also championed the Tata Nano, the world's cheapest car."
+  },
+  "Samuel Johnson": {
+   "born": "1709",
+   "died": "1784",
+   "role": "Writer and lexicographer",
+   "bio": "Samuel Johnson was an English writer who compiled the first great Dictionary of the English Language in 1755. Poet, essayist and the most quoted conversationalist of his age, his life was immortalised in Boswell's famous biography."
+  },
+  "Serena Williams": {
+   "born": "1981",
+   "role": "Tennis champion",
+   "bio": "American tennis legend who won 23 Grand Slam singles titles, the most in the Open Era, along with four Olympic gold medals. Born in Saginaw, Michigan, and raised in Compton, California, she dominated women's tennis for over two decades and became a successful businesswoman and advocate for women."
+  },
+  "Simone Weil": {
+   "bio": "Simone Weil was a French philosopher, mystic and political activist. Her posthumously published works, including Gravity and Grace and The Need for Roots, combine rigorous thought with deep spiritual and social concern.",
+   "born": "1909",
+   "died": "1943",
+   "role": "Philosopher and activist"
+  },
+  "Steve Jobs": {
+   "born": "1955",
+   "died": "2011",
+   "role": "Co-founder of Apple",
+   "bio": "Co-founder of Apple, Steve Jobs helped launch the personal computer era and later reinvented music, phones and tablets with the iPod, iPhone and iPad. Forced out of Apple in 1985, he founded NeXT and built Pixar into a major studio before returning in 1997 to rescue the company he had started."
+  },
+  "Thomas Carlyle": {
+   "born": "1795",
+   "died": "1881",
+   "role": "Scottish historian and essayist",
+   "bio": "Thomas Carlyle was a Scottish historian, philosopher and essayist whose works, including Sartor Resartus and On Heroes, Hero-Worship, and the Heroic in History, shaped Victorian thought. His history of the French Revolution is regarded as a classic of the genre."
+  },
+  "Thomas Edison": {
+   "born": "1847",
+   "died": "1931",
+   "role": "American inventor and businessman",
+   "bio": "Thomas Edison was an American inventor who developed the phonograph, the motion picture camera and the first practical electric light bulb. He held over a thousand US patents and founded the first industrial research laboratory at Menlo Park, New Jersey."
+  },
+  "Thomas Jefferson": {
+   "born": "1743",
+   "died": "1826",
+   "role": "Third US President",
+   "bio": "Thomas Jefferson was an American statesman and Founding Father who wrote the Declaration of Independence and served as the third President of the United States (1801–1809). He founded the University of Virginia and doubled the nation's size with the Louisiana Purchase."
+  },
+  "Thomas Paine": {
+   "born": "1737",
+   "died": "1809",
+   "role": "Political writer",
+   "bio": "Thomas Paine was an English-born political writer whose pamphlet Common Sense in 1776 galvanised the American Revolution. His Rights of Man defended the French Revolution against Burke, and his works made him one of the most influential pamphleteers in history."
+  },
+  "Ursula K. Le Guin": {
+   "bio": "Ursula K. Le Guin (1929–2018) was an American author of science fiction and fantasy, known for A Wizard of Earthsea, The Left Hand of Darkness, and The Dispossessed."
+  },
+  "Walt Whitman": {
+   "born": "1819",
+   "died": "1892",
+   "role": "Poet",
+   "bio": "American poet best known for the collection Leaves of Grass (1855).",
+   "credit": "Samuel Murray, Public domain"
+  },
+  "Warren Buffett": {
+   "born": "1930",
+   "role": "Investor, CEO of Berkshire Hathaway",
+   "bio": "Investor Warren Buffett, the 'Oracle of Omaha', turned Berkshire Hathaway into one of the world's largest conglomerates through patient, disciplined value investing. Famous for his annual shareholder letters and frugal personal habits, he has pledged to give away the great majority of his fortune."
+  },
+  "William Faulkner": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "American novelist (1897–1962); Nobel Prize in Literature, 1949.",
+   "credit": ""
+  },
+  "Wisława Szymborska": {
+   "born": "",
+   "died": "",
+   "role": "",
+   "bio": "Polish poet and essayist (1923–2012); Nobel Prize in Literature, 1996.",
+   "credit": ""
+  },
+  "Zhuangzi": {
+   "born": "369 BC",
+   "died": "286 BC",
+   "role": "Philosopher",
+   "bio": "Zhuangzi was a Chinese Taoist philosopher of the Warring States period, second only to Lao Tzu in the Taoist tradition. His book, the Zhuangzi, mixes parables, dialogues, and dreams to argue for freedom from convention and care."
+  },
+  "Zig Ziglar": {
+   "born": "1926",
+   "died": "2012",
+   "role": "American motivational speaker and author",
+   "bio": "Zig Ziglar was an American author and motivational speaker who became one of the most influential sales and personal-development trainers of the twentieth century. His book See You at the Top and his famous line 'Your attitude, not your aptitude, will determine your altitude' reached millions."
+  }
+ }
+}
