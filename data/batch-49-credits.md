@@ -1,0 +1,61 @@
+# Batch 49 portrait credits (Wikimedia Commons, free licences)
+# Face-card day. Portraits reused from an earlier verified pool are noted as such.
+
+- Alan Turing — portrait reused from earlier verified batch pool (alan-turing.jpg)
+- Alexander Pope — portrait reused from earlier verified batch pool (alexander-pope.jpg)
+- Alfred Tennyson — portrait reused from earlier verified batch pool (alfred-tennyson.jpg)
+- Anton Chekhov — portrait reused from earlier verified batch pool (anton-chekhov.jpg)
+- Audrey Hepburn — portrait reused from earlier verified batch pool (audrey-hepburn.jpg)
+- Ayn Rand — https://commons.wikimedia.org/wiki/File:Ayn_Rand_(1943_Talbot_portrait).jpg — Public domain — Talbot
+- B.R. Ambedkar — portrait reused from earlier verified batch pool (b-r-ambedkar.jpg)
+- Barack Obama — portrait reused from earlier verified batch pool (barack-obama.jpg)
+- Charlie Chaplin — portrait reused from earlier verified batch pool (charlie-chaplin.jpg)
+- Charlotte Brontë — portrait reused from earlier verified batch pool (charlotte-bronte.jpg)
+- Cicero — portrait reused from earlier verified batch pool (cicero.jpg)
+- Daisaku Ikeda — portrait reused from earlier verified batch pool (daisaku-ikeda.jpg)
+- Dale Carnegie — portrait reused from earlier verified batch pool (dale-carnegie.jpg)
+- David Hume — portrait reused from earlier verified batch pool (david-hume.jpg)
+- Donald Trump — portrait reused from earlier verified batch pool (donald-trump.jpg)
+- Eckhart Tolle — portrait reused from earlier verified batch pool (eckhart-tolle.jpg)
+- Elbert Hubbard — portrait reused from earlier verified batch pool (elbert-hubbard.jpg)
+- Epicurus — https://commons.wikimedia.org/wiki/File:Epicurus_bust2.jpg — Public domain — ChrisO
+- Francis Bacon — portrait reused from earlier verified batch pool (francis-bacon.jpg)
+- Frederick Douglass — portrait reused from earlier verified batch pool (frederick-douglass.jpg)
+- H. L. Mencken — https://commons.wikimedia.org/wiki/File:H-L-Mencken-1928.jpg — Public domain — Ben Pinchot
+- Hegel — https://commons.wikimedia.org/wiki/File:Hegel_portrait_by_Schlesinger_1831.jpg — Public domain — Jakob Schlesinger
+- Henry Wadsworth Longfellow — portrait reused from earlier verified batch pool (henry-wadsworth-longfellow.jpg)
+- Immanuel Kant — portrait reused from earlier verified batch pool (immanuel-kant.jpg)
+- J.K. Rowling — portrait reused from earlier verified batch pool (j-k-rowling.jpg)
+- James Joyce — portrait reused from earlier verified batch pool (james-joyce.jpg)
+- James Russell Lowell — https://commons.wikimedia.org/wiki/File:James_Russell_Lowell._From_the_crayon_portrait_by_Samuel_Worcester_Rowse.jpg — Public domain — Samuel Worcester Rowse
+- Jean Sibelius — https://commons.wikimedia.org/wiki/File:Jean_sibelius.jpg — Public domain — Daniel Nyblin
+- Jiddu Krishnamurti — portrait reused from earlier verified batch pool (jiddu-krishnamurti.jpg)
+- Jim Rohn — portrait reused from earlier verified batch pool (jim-rohn.jpg)
+- John Keats — portrait reused from earlier verified batch pool (john-keats.jpg)
+- John Milton — https://commons.wikimedia.org/wiki/File:William_Faithorne,_John_Milton,_1670,_NGA_55055.jpg — Public domain (CC0) — William Faithorne
+- Jonathan Swift — portrait reused from earlier verified batch pool (jonathan-swift.jpg)
+- Katherine Mansfield — portrait reused from earlier verified batch pool (katherine-mansfield.jpg)
+- Malala Yousafzai — portrait reused from earlier verified batch pool (malala-yousafzai.jpg)
+- Marie Curie — portrait reused from earlier verified batch pool (marie-curie.jpg)
+- Montesquieu — https://commons.wikimedia.org/wiki/File:Charles_Montesquieu.jpg — Public domain — 
+- Muhammad Ali — portrait reused from earlier verified batch pool (muhammad-ali.jpg)
+- Omar Khayyam — https://commons.wikimedia.org/wiki/File:Hakim_Omar_Khayam_-_panoramio.jpg — CC BY 3.0 — Alireza Javaheri
+- Ovid — portrait reused from earlier verified batch pool (ovid.jpg)
+- Paulo Coelho — portrait reused from earlier verified batch pool (paulo-coelho.jpg)
+- Pearl Buck — portrait reused from earlier verified batch pool (pearl-buck.jpg)
+- Pericles — https://commons.wikimedia.org/wiki/File:Pericles_Pio-Clementino_Inv269.jpg — Public domain — 
+- Ratan Tata — portrait reused from earlier verified batch pool (ratan-tata.jpg)
+- Richard Wright — https://commons.wikimedia.org/wiki/File:Richard_Wright.jpg — Public domain — Carl Van Vechten
+- Samuel Johnson — portrait reused from earlier verified batch pool (samuel-johnson.jpg)
+- Serena Williams — portrait reused from earlier verified batch pool (serena-williams.jpg)
+- Steve Jobs — portrait reused from earlier verified batch pool (steve-jobs.jpg)
+- Thomas Carlyle — portrait reused from earlier verified batch pool (thomas-carlyle.jpg)
+- Thomas Edison — portrait reused from earlier verified batch pool (thomas-edison.jpg)
+- Thomas Jefferson — portrait reused from earlier verified batch pool (thomas-jefferson.jpg)
+- Thomas Paine — portrait reused from earlier verified batch pool (thomas-paine.jpg)
+- Walt Whitman — portrait reused from earlier verified batch pool (walt-whitman.jpg)
+- Warren Buffett — portrait reused from earlier verified batch pool (warren-buffett.jpg)
+- William Godwin — https://commons.wikimedia.org/wiki/File:WilliamGodwin.jpg — Public domain — James Northcote
+- William Wordsworth — portrait reused from earlier verified batch pool (william-wordsworth.jpg)
+- Zhuangzi — portrait reused from earlier verified batch pool (zhuangzi.jpg)
+- Zig Ziglar — portrait reused from earlier verified batch pool (zig-ziglar.jpg)
