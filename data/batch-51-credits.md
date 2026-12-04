@@ -1,0 +1,66 @@
+# Batch 51 — portrait credits
+
+Face-card portraits for Batch 51 (b7079–b7178). All portraits from Wikimedia Commons, free-licensed. Pool portraits reused from earlier verified batches (licence/photographer per batch-47 credits, except Mother Teresa per earlier batch credits); 15 portraits freshly downloaded and verified via the Commons API on 2026-12-04.
+
+- Alan Turing — https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg — Public domain — Elliott & Fry
+- Alexander Pope — https://commons.wikimedia.org/wiki/File:Alexander_Pope_by_Michael_Dahl.jpg — Public domain — Michael Dahl
+- Alfred Tennyson — https://commons.wikimedia.org/wiki/File:Cameron_Tennyson_1866.jpg — Public domain — Julia Margaret Cameron (1866)
+- Antoine de Saint-Exupéry — https://commons.wikimedia.org/wiki/File:Antoine_de_Saint-Euxpery_(1920).jpg — Public domain — unknown author (Saint-Exupéry in 1920)
+- Anton Chekhov — https://commons.wikimedia.org/wiki/File:Anton_Pavlovich_Chekhov.jpg — Public domain — Unknown author
+- Arthur Rimbaud — https://commons.wikimedia.org/wiki/File:Arthur_Rimbaud_by_Étienne_Carjat,_1872,_color.jpg — Public domain — Étienne Carjat
+- Audrey Hepburn — https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_1956_(2).jpg — Public domain — Paramount, photo by Bud Fraker
+- Barack Obama — https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg — Public domain — Pete Souza (White House)
+- Bram Stoker — https://commons.wikimedia.org/wiki/File:Bram_Stoker_1906.jpg — Public domain — unidentified photographer
+- Buzz Aldrin — https://commons.wikimedia.org/wiki/File:Buzz_Aldrin_(S69-31743).jpg — Public domain — NASA
+- Charlie Chaplin — https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait.jpg — Public domain — Strauss-Peyton Studio
+- Charlotte Brontë — https://commons.wikimedia.org/wiki/File:Charlotte_Bronte_by_George_Richmond.jpg — Public domain — George Richmond
+- Cicero — https://commons.wikimedia.org/wiki/File:Marcus_Tullius_Cicero.jpg — Public domain — artist not recorded
+- Daisaku Ikeda — https://commons.wikimedia.org/wiki/File:DaisakuIkedaTokyoMay2010.jpg — CC BY-SA 3.0 — Rukomii
+- Dale Carnegie — https://commons.wikimedia.org/wiki/File:Dale_Carnegie_(1937).jpg — Public domain — unknown author
+- Daniel Defoe — https://commons.wikimedia.org/wiki/File:Daniel_Defoe_1706.jpg — Public domain — Michael Van der Gucht
+- David Hume — https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg — Public domain — Allan Ramsay
+- Dietrich Bonhoeffer — https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1987-074-16,_Dietrich_Bonhoeffer.jpg — CC BY-SA 3.0 de — Bundesarchiv
+- Donald Trump — https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg — Public domain — Daniel Torok (White House)
+- Dwight D. Eisenhower — https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg — Public domain — White House
+- Eckhart Tolle — https://commons.wikimedia.org/wiki/File:Eckhart_Tolle_front.jpg — CC BY-SA 3.0 — Kyle Hoobin
+- Francis Bacon — https://commons.wikimedia.org/wiki/File:Somer_Francis_Bacon.jpg — Public domain — Paul van Somer I
+- Frederick Douglass — https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg — Public domain — George Kendall Warren
+- Henry Wadsworth Longfellow — https://commons.wikimedia.org/wiki/File:Henry_Wadsworth_Longfellow,_photographed_by_Julia_Margaret_Cameron_in_1868.jpg — Public domain — Julia Margaret Cameron (1868)
+- Immanuel Kant — https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg — Public domain — Johann Gottlieb Becker
+- J.K. Rowling — https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg — CC BY 2.0 — Daniel Ogren
+- J.R.R. Tolkien — https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg — Public domain — unknown photo studio, 1925–26
+- James Joyce — https://commons.wikimedia.org/wiki/File:Revolutionary_Joyce_Better_Contrast.jpg — Public domain — Camille Ruf (1915 photograph)
+- James Madison — https://commons.wikimedia.org/wiki/File:James_Madison_by_Gilbert_Stuart_(cropped).jpg — Public domain — Gilbert Stuart
+- Jim Rohn — https://commons.wikimedia.org/wiki/File:Jim_rohn.jpg — CC BY-SA 4.0 — Tajul Islam Apurbo
+- Jimmy Carter — https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Jimmy_Carter_(1977).jpg — Public domain — The White House
+- John Wesley — https://commons.wikimedia.org/wiki/File:Portrait_of_John_Wesley_(by_George_Romney).jpg — Public domain — George Romney
+- John of the Cross — https://commons.wikimedia.org/wiki/File:Zurbarán_(atribuido)-John_of_the_Cross-1656.jpg — Public domain — attributed to Francisco de Zurbarán
+- José Rizal — https://commons.wikimedia.org/wiki/File:Jose_Rizal_full.jpg — Public domain — unknown author (portrait c. 1890s)
+- Katherine Mansfield — https://commons.wikimedia.org/wiki/File:Mansfield_1917_cropped.jpg — Public domain — photographer unknown
+- Langston Hughes — https://commons.wikimedia.org/wiki/File:Langston_Hughes_1936.jpg — Public domain — Carl Van Vechten, 29 February 1936 (Library of Congress)
+- Lucretius — https://commons.wikimedia.org/wiki/File:Lucretius_Rome.jpg — Public domain — photo: StefanoRR; sculpture: unknown artist
+- Malala Yousafzai — https://commons.wikimedia.org/wiki/File:Malala_Yousafzai_2023_portrait_2x3.jpg — CC BY 2.0 — flowcomm (2023 Nelson Mandela Annual Lecture portrait)
+- Marie Curie — https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg — Public domain — Henri Manuel (c. 1920)
+- Meister Eckhart — https://commons.wikimedia.org/wiki/File:Meister_Eckhart_base_copie.jpg — CC BY-SA 4.0 — Andrea di Bonaiuto (fresco detail; Wikipedia lead image for Meister Eckhart)
+- Mother Teresa — https://commons.wikimedia.org/wiki/File:Mother_Teresa_(49096605572).jpg — CC BY-SA 2.0 — John Mathew Smith & www.celebrity-photos.com from Laurel, Maryland, USA
+- Muhammad Ali — https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg — Public domain — Ira Rosenberg
+- Ovid — https://commons.wikimedia.org/wiki/File:Publius_Ovidius_Naso.jpg — Public domain — scan by User:Gabor
+- Paulo Coelho — https://commons.wikimedia.org/wiki/File:Paulo_Coelho,_June_2024.jpg — CC BY-SA 2.0 — Lula Oficial
+- Pearl Buck — https://commons.wikimedia.org/wiki/File:Pearl_Buck.jpg — Public domain — Arnold Genthe
+- Phillis Wheatley — https://commons.wikimedia.org/wiki/File:Phillis_Wheatley_frontispiece.jpg — Public domain — after Scipio Moorhead
+- Ratan Tata — https://commons.wikimedia.org/wiki/File:Shri_Ratan_Naval_Tata.jpg — CC BY-SA 4.0 — photographer not stated in file metadata
+- Robert Frost — https://commons.wikimedia.org/wiki/File:Robert_Frost_NYWTS_4.jpg — Public domain — Walter Albertin, 1959 (Library of Congress, New York World-Telegram & Sun collection)
+- Samuel Johnson — https://commons.wikimedia.org/wiki/File:Samuel_Johnson_by_Joshua_Reynolds.jpg — Public domain — Joshua Reynolds
+- Serena Williams — https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png — CC BY-SA 4.0 — Andrew Henkelman
+- St. Augustine — https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg — Public domain — Philippe de Champaigne
+- Steve Jobs — https://upload.wikimedia.org/wikipedia/commons/d/dd/Steve_Jobs_and_Macintosh_computer%2C_January_1984%2C_by_Bernard_Gotfryd_-_edited.jpg — Public domain — Bernard Gotfryd
+- Teresa of Avila — https://commons.wikimedia.org/wiki/File:Arnold_van_Westerhout_-_Portrait_of_Teresa_of_Ávila.jpg — Public domain — Arnold van Westerhout
+- Thomas Edison — https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg — Public domain — Louis Bachrach (c. 1922)
+- Thomas Paine — https://commons.wikimedia.org/wiki/File:Laurent_Dabos_–_Thomas_Paine_–_Google_Art_Project.jpg — Public domain — Laurent Dabos
+- Walt Whitman — https://commons.wikimedia.org/wiki/File:Portrait_of_Walt_Whitman_by_Samuel_Murray_photograph_1891.jpg — Public domain — Samuel Murray (1891 photograph)
+- Warren Buffett — https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg — CC BY-SA 2.0 — Mark Hirschey
+- William Wordsworth — https://commons.wikimedia.org/wiki/File:Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg — Public domain — Benjamin Robert Haydon
+- Zhuangzi — https://commons.wikimedia.org/wiki/File:Zhuangzi.jpg — Public domain — unknown author
+- Zig Ziglar — https://commons.wikimedia.org/wiki/File:Zig_Ziglar_at_Get_Motivated_Seminar,_Cow_Palace_2009-3-24_3.JPG — CC BY-SA 3.0 — BrokenSphere
+
+Portrait coverage: 60/60 authors.
