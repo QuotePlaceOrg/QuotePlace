@@ -1,0 +1,1186 @@
+{
+ "quotes": [
+  {
+   "id": "b8379",
+   "t": "Courage is the quality most essential to understanding the Language of the World.",
+   "a": "Paulo Coelho",
+   "c": "Courage",
+   "img": "images/batch-64/b8379.jpg",
+   "source": "The Alchemist (1988)"
+  },
+  {
+   "id": "b8380",
+   "t": "What makes a person hate themselves? Cowardice, perhaps. Or the eternal fear of being wrong, of not doing what others expect.",
+   "a": "Paulo Coelho",
+   "c": "Courage",
+   "img": "images/batch-64/b8380.jpg",
+   "source": "Veronika Decides to Die (1998)"
+  },
+  {
+   "id": "b8381",
+   "t": "Everyone is indeed crazy, but the craziest are the ones who don't know they're crazy; they just keep repeating what others tell them to.",
+   "a": "Paulo Coelho",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8381.jpg",
+   "source": "Veronika Decides to Die (1998)"
+  },
+  {
+   "id": "b8382",
+   "t": "Help will always be given at Hogwarts to those who ask for it.",
+   "a": "J.K. Rowling",
+   "c": "Friendship",
+   "img": "images/batch-64/b8382.jpg",
+   "source": "Harry Potter and the Chamber of Secrets (1998)"
+  },
+  {
+   "id": "b8383",
+   "t": "Curiosity is not a sin. But we should exercise caution with our curiosity.",
+   "a": "J.K. Rowling",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8383.jpg",
+   "source": "Harry Potter and the Goblet of Fire (2000)"
+  },
+  {
+   "id": "b8384",
+   "t": "Wit beyond measure is man's greatest treasure.",
+   "a": "J.K. Rowling",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8384.jpg",
+   "source": "Harry Potter and the Order of the Phoenix (2003)"
+  },
+  {
+   "id": "b8385",
+   "t": "We are greater than the sum of our individual ambitions, and we remain more than a collection of red states and blue states.",
+   "a": "Barack Obama",
+   "c": "Life",
+   "img": "images/batch-64/b8385.jpg",
+   "source": "Election-night victory speech, Chicago (2012)"
+  },
+  {
+   "id": "b8386",
+   "t": "Our challenges may be new. The instruments with which we meet them may be new. But those values upon which our success depends — honesty and hard work, courage and fair play, tolerance and curiosity, loyalty and patriotism — these things are old.",
+   "a": "Barack Obama",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8386.jpg",
+   "source": "First inaugural address (2009)"
+  },
+  {
+   "id": "b8387",
+   "t": "We can acknowledge that oppression will always be with us, and still strive for justice.",
+   "a": "Barack Obama",
+   "c": "Courage",
+   "img": "images/batch-64/b8387.jpg",
+   "source": "Nobel Peace Prize lecture, Oslo (2009)"
+  },
+  {
+   "id": "b8388",
+   "t": "Just be yourself and be driven by the desire to make a difference.",
+   "a": "Ratan Tata",
+   "c": "Action",
+   "img": "images/batch-64/b8388.jpg",
+   "source": "Convocation address, Great Lakes Institute of Management (2015)"
+  },
+  {
+   "id": "b8389",
+   "t": "I would like to be remembered as a clean businessman who has not partaken in any twists and turns beneath the surface, and one who has been reasonably successful.",
+   "a": "Ratan Tata",
+   "c": "Success",
+   "img": "images/batch-64/b8389.jpg",
+   "source": "Interview, Fortune India (2011)"
+  },
+  {
+   "id": "b8390",
+   "t": "Compromise can set in gradually, in a very small way, but there's no turning back once you are in.",
+   "a": "Ratan Tata",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8390.jpg",
+   "source": "Farewell interview with Christabelle Noronha, Tata Sons (2012)"
+  },
+  {
+   "id": "b8391",
+   "t": "I've had people put me down because I didn't look like them — I look stronger.",
+   "a": "Serena Williams",
+   "c": "Courage",
+   "img": "images/batch-64/b8391.jpg",
+   "source": "Sports Illustrated Sportsperson of the Year acceptance speech (2015)"
+  },
+  {
+   "id": "b8392",
+   "t": "But please know that I am more grateful for you than I can ever express in words.",
+   "a": "Serena Williams",
+   "c": "Love",
+   "img": "images/batch-64/b8392.jpg",
+   "source": "Essay, Vogue (2022)"
+  },
+  {
+   "id": "b8393",
+   "t": "I keep saying to myself, I wish it could be easy for me, but it's not. I'm torn: I don't want it to be over, but at the same time I'm ready for what's next.",
+   "a": "Serena Williams",
+   "c": "Life",
+   "img": "images/batch-64/b8393.jpg",
+   "source": "Essay, Vogue (2022)"
+  },
+  {
+   "id": "b8394",
+   "t": "The new problem has the advantage of drawing a fairly sharp line between the physical and the intellectual capacities of a man.",
+   "a": "Alan Turing",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8394.jpg",
+   "source": "Computing Machinery and Intelligence, Mind (1950)"
+  },
+  {
+   "id": "b8395",
+   "t": "If the man were to try and pretend to be the machine he would clearly make a very poor showing.",
+   "a": "Alan Turing",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8395.jpg",
+   "source": "Computing Machinery and Intelligence, Mind (1950)"
+  },
+  {
+   "id": "b8396",
+   "t": "The machine interprets whatever it is told in a quite definite manner without any sense of humour or sense of proportion.",
+   "a": "Alan Turing",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8396.jpg",
+   "source": "Lecture to the London Mathematical Society (1947)"
+  },
+  {
+   "id": "b8397",
+   "t": "Whatever has a price can be replaced by something else as its equivalent; on the other hand, whatever is above all price, and therefore admits of no equivalent, has a dignity.",
+   "a": "Immanuel Kant",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8397.jpg",
+   "source": "Groundwork of the Metaphysics of Morals (1785)"
+  },
+  {
+   "id": "b8398",
+   "t": "The light dove cleaving in free flight the thin air, whose resistance it feels, might imagine that her movements would be far more free and rapid in airless space.",
+   "a": "Immanuel Kant",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8398.jpg",
+   "source": "Critique of Pure Reason (1781)"
+  },
+  {
+   "id": "b8399",
+   "t": "That is sublime which even to be able to think of demonstrates a faculty of the mind that surpasses every measure of the senses.",
+   "a": "Immanuel Kant",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8399.jpg",
+   "source": "Critique of the Power of Judgment (1790)"
+  },
+  {
+   "id": "b8400",
+   "t": "One by one they were all becoming shades.",
+   "a": "James Joyce",
+   "c": "Life",
+   "img": "images/batch-64/b8400.jpg",
+   "source": "Dubliners, 'The Dead' (1914)"
+  },
+  {
+   "id": "b8401",
+   "t": "I am the servant of two masters, Stephen said, an English and an Italian.",
+   "a": "James Joyce",
+   "c": "Life",
+   "img": "images/batch-64/b8401.jpg",
+   "source": "Ulysses (1922)"
+  },
+  {
+   "id": "b8402",
+   "t": "The soul is in a manner all that is: the soul is the form of forms.",
+   "a": "James Joyce",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8402.jpg",
+   "source": "Ulysses (1922)"
+  },
+  {
+   "id": "b8403",
+   "t": "A government of our own is our natural right.",
+   "a": "Thomas Paine",
+   "c": "Courage",
+   "img": "images/batch-64/b8403.jpg",
+   "source": "Common Sense (1776)"
+  },
+  {
+   "id": "b8404",
+   "t": "Man has no property in man; neither has any generation a property in the generations which are to follow.",
+   "a": "Thomas Paine",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8404.jpg",
+   "source": "Rights of Man (1791)"
+  },
+  {
+   "id": "b8405",
+   "t": "My own line of reasoning is to myself as straight and clear as a ray of light.",
+   "a": "Thomas Paine",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8405.jpg",
+   "source": "The American Crisis No. I (1776)"
+  },
+  {
+   "id": "b8406",
+   "t": "The True Man of ancient times knew nothing of loving life, knew nothing of hating death.",
+   "a": "Zhuangzi",
+   "c": "Calm",
+   "img": "images/batch-64/b8406.jpg",
+   "source": "Zhuangzi, ch. 6 (Watson trans.)"
+  },
+  {
+   "id": "b8407",
+   "t": "Heaven and earth have their great beauties but do not speak of them; the four seasons have their clear-marked regularity but do not discuss it.",
+   "a": "Zhuangzi",
+   "c": "Calm",
+   "img": "images/batch-64/b8407.jpg",
+   "source": "Zhuangzi, ch. 22 (Watson trans.)"
+  },
+  {
+   "id": "b8408",
+   "t": "If there is no other, there is no I. If there is no I, there is nothing to apprehend.",
+   "a": "Zhuangzi",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8408.jpg",
+   "source": "Zhuangzi, ch. 2 (Watson trans.)"
+  },
+  {
+   "id": "b8409",
+   "t": "Dust as we are, the immortal spirit grows like harmony in music.",
+   "a": "William Wordsworth",
+   "c": "Life",
+   "img": "images/batch-64/b8409.jpg",
+   "source": "The Prelude (1850), Book I"
+  },
+  {
+   "id": "b8410",
+   "t": "The eye — it cannot choose but see; we cannot bid the ear be still; our bodies feel, where'er they be, against or with our will.",
+   "a": "William Wordsworth",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8410.jpg",
+   "source": "Expostulation and Reply (1798)"
+  },
+  {
+   "id": "b8411",
+   "t": "A simple child, that lightly draws its breath, and feels its life in every limb, what should it know of death?",
+   "a": "William Wordsworth",
+   "c": "Life",
+   "img": "images/batch-64/b8411.jpg",
+   "source": "We Are Seven (1798)"
+  },
+  {
+   "id": "b8412",
+   "t": "I am not against anyone. Neither am I here to speak in terms of personal revenge against the Taliban or any other terrorist group.",
+   "a": "Malala Yousafzai",
+   "c": "Courage",
+   "img": "images/batch-64/b8412.jpg",
+   "source": "Address to the United Nations Youth Assembly (12 July 2013)"
+  },
+  {
+   "id": "b8413",
+   "t": "We must not forget that millions of people are suffering from poverty, injustice and ignorance.",
+   "a": "Malala Yousafzai",
+   "c": "Action",
+   "img": "images/batch-64/b8413.jpg",
+   "source": "Address to the United Nations Youth Assembly (12 July 2013)"
+  },
+  {
+   "id": "b8414",
+   "t": "Today, in half of the world, we see rapid progress and development. However, there are many countries where millions still suffer from the very old problems of war, poverty and injustice.",
+   "a": "Malala Yousafzai",
+   "c": "Life",
+   "img": "images/batch-64/b8414.jpg",
+   "source": "Nobel Peace Prize Lecture (2014)"
+  },
+  {
+   "id": "b8415",
+   "t": "Resignation is not always a virtue; it is a crime when it encourages oppression.",
+   "a": "José Rizal",
+   "c": "Courage",
+   "img": "images/batch-64/b8415.jpg",
+   "source": "El Filibusterismo (1891), Chapter 7"
+  },
+  {
+   "id": "b8416",
+   "t": "The people do not complain because they have no voice, do not move because they are lethargic, and you say that they do not suffer because you have not seen their hearts bleed.",
+   "a": "José Rizal",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8416.jpg",
+   "source": "Noli Me Tangere (1887)"
+  },
+  {
+   "id": "b8417",
+   "t": "I do not see why I have to lower my head when I can raise it, to give it over to my enemies when I can humble them.",
+   "a": "José Rizal",
+   "c": "Courage",
+   "img": "images/batch-64/b8417.jpg",
+   "source": "Noli Me Tangere (1887), Chapter 25"
+  },
+  {
+   "id": "b8418",
+   "t": "Before I built a wall I'd ask to know what I was walling in or walling out.",
+   "a": "Robert Frost",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8418.jpg",
+   "source": "Mending Wall, in North of Boston (1914)"
+  },
+  {
+   "id": "b8419",
+   "t": "The land was ours before we were the land's.",
+   "a": "Robert Frost",
+   "c": "Life",
+   "img": "images/batch-64/b8419.jpg",
+   "source": "The Gift Outright (1942)"
+  },
+  {
+   "id": "b8420",
+   "t": "I have it in me so much nearer home to scare myself with my own desert places.",
+   "a": "Robert Frost",
+   "c": "Life",
+   "img": "images/batch-64/b8420.jpg",
+   "source": "Desert Places, in A Further Range (1936)"
+  },
+  {
+   "id": "b8421",
+   "t": "It does not do to leave a live dragon out of your calculations, if you live near him.",
+   "a": "J.R.R. Tolkien",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8421.jpg",
+   "source": "The Hobbit (1937)"
+  },
+  {
+   "id": "b8422",
+   "t": "He that breaks a thing to find out what it is has left the path of wisdom.",
+   "a": "J.R.R. Tolkien",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8422.jpg",
+   "source": "The Fellowship of the Ring (1954)"
+  },
+  {
+   "id": "b8423",
+   "t": "Home is behind, the world ahead, and there are many paths to tread through shadows to the edge of night, until the stars are all alight.",
+   "a": "J.R.R. Tolkien",
+   "c": "Courage",
+   "img": "images/batch-64/b8423.jpg",
+   "source": "The Fellowship of the Ring (1954)"
+  },
+  {
+   "id": "b8424",
+   "t": "Accepted authority rests first of all on reason.",
+   "a": "Antoine de Saint-Exupéry",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8424.jpg",
+   "source": "The Little Prince (1943), Chapter 10"
+  },
+  {
+   "id": "b8425",
+   "t": "When he has finished getting himself ready in the morning, he must go get the planet ready.",
+   "a": "Antoine de Saint-Exupéry",
+   "c": "Habits",
+   "img": "images/batch-64/b8425.jpg",
+   "source": "The Little Prince (1943), Chapter 5"
+  },
+  {
+   "id": "b8426",
+   "t": "The earth teaches us more about ourselves than all the books, because it resists us.",
+   "a": "Antoine de Saint-Exupéry",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8426.jpg",
+   "source": "Wind, Sand and Stars (1939)"
+  },
+  {
+   "id": "b8427",
+   "t": "Bring me all of your dreams, you dreamers, bring me all of your heart melodies that I may wrap them in a blue cloud-cloth away from the too-rough fingers of the world.",
+   "a": "Langston Hughes",
+   "c": "Love",
+   "img": "images/batch-64/b8427.jpg",
+   "source": "The Dream Keeper, in The Weary Blues (1926)"
+  },
+  {
+   "id": "b8428",
+   "t": "I play it cool and dig all jive, that's the reason I stay alive.",
+   "a": "Langston Hughes",
+   "c": "Life",
+   "img": "images/batch-64/b8428.jpg",
+   "source": "Motto, in Montage of a Dream Deferred (1951)"
+  },
+  {
+   "id": "b8429",
+   "t": "The night is beautiful, so the faces of my people.",
+   "a": "Langston Hughes",
+   "c": "Happiness",
+   "img": "images/batch-64/b8429.jpg",
+   "source": "My People"
+  },
+  {
+   "id": "b8430",
+   "t": "The vitality of language lies in its ability to limn the actual, imagined and possible lives of its speakers, readers, writers.",
+   "a": "Toni Morrison",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8430.jpg",
+   "source": "Nobel Prize Lecture (1993)"
+  },
+  {
+   "id": "b8431",
+   "t": "She had nothing to fall back on: not maleness, not whiteness, not ladyhood, not anything. And out of the profound desolation of her reality she may very well have invented herself.",
+   "a": "Toni Morrison",
+   "c": "Courage",
+   "img": "images/batch-64/b8431.jpg",
+   "source": "What the Black Woman Thinks About Women's Lib, New York Times Magazine (1971)"
+  },
+  {
+   "id": "b8432",
+   "t": "Because each had discovered years before that they were neither white nor male, and that all freedom and triumph was forbidden to them, they had set about creating something else to be.",
+   "a": "Toni Morrison",
+   "c": "Courage",
+   "img": "images/batch-64/b8432.jpg",
+   "source": "Sula (1973)"
+  },
+  {
+   "id": "b8433",
+   "t": "Anyone who has ever struggled with poverty knows how extremely expensive it is to be poor.",
+   "a": "James Baldwin",
+   "c": "Life",
+   "img": "images/batch-64/b8433.jpg",
+   "source": "Fifth Avenue, Uptown: A Letter from Harlem, in Nobody Knows My Name (1961)"
+  },
+  {
+   "id": "b8434",
+   "t": "For, while the tale of how we suffer, and how we are delighted, and how we may triumph is never new, it always must be heard.",
+   "a": "James Baldwin",
+   "c": "Life",
+   "img": "images/batch-64/b8434.jpg",
+   "source": "Sonny's Blues (1957)"
+  },
+  {
+   "id": "b8435",
+   "t": "Any real change implies the breakup of the world as one has always known it, the loss of all that gave one an identity, the end of safety.",
+   "a": "James Baldwin",
+   "c": "Courage",
+   "img": "images/batch-64/b8435.jpg",
+   "source": "Faulkner and Desegregation, in Nobody Knows My Name (1961)"
+  },
+  {
+   "id": "b8436",
+   "t": "I love man as my fellow; but his sceptre, real or usurped, extends not to me, unless the reason of an individual demands my homage; and even then the submission is to reason, and not to man.",
+   "a": "Mary Wollstonecraft",
+   "c": "Courage",
+   "img": "images/batch-64/b8436.jpg",
+   "source": "A Vindication of the Rights of Woman (1792)"
+  },
+  {
+   "id": "b8437",
+   "t": "How much more respectable is the woman who earns her own bread by fulfilling any duty, than the most accomplished beauty!",
+   "a": "Mary Wollstonecraft",
+   "c": "Success",
+   "img": "images/batch-64/b8437.jpg",
+   "source": "A Vindication of the Rights of Woman (1792), Chapter 9"
+  },
+  {
+   "id": "b8438",
+   "t": "It is justice, not charity, that is wanting in the world.",
+   "a": "Mary Wollstonecraft",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8438.jpg",
+   "source": "A Vindication of the Rights of Woman (1792), Chapter 9"
+  },
+  {
+   "id": "b8439",
+   "t": "Cricket has been my life, it is oxygen to me.",
+   "a": "Sachin Tendulkar",
+   "c": "Life",
+   "img": "images/batch-64/b8439.jpg",
+   "source": "Press conference following his retirement (2013)"
+  },
+  {
+   "id": "b8440",
+   "t": "The despotism of custom is everywhere the standing hindrance to human advancement.",
+   "a": "John Stuart Mill",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8440.jpg",
+   "source": "On Liberty (1859)"
+  },
+  {
+   "id": "b8441",
+   "t": "Man serves the interests of no creature except himself.",
+   "a": "George Orwell",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8441.jpg",
+   "source": "Animal Farm (1945)"
+  },
+  {
+   "id": "b8442",
+   "t": "Kingship is possible only with assistance; one wheel alone does not move.",
+   "a": "Chanakya",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8442.jpg",
+   "source": "Arthashastra"
+  },
+  {
+   "id": "b8443",
+   "t": "Eneke the bird says that since men have learned to shoot without missing, he has learned to fly without perching.",
+   "a": "Chinua Achebe",
+   "c": "Action",
+   "img": "images/batch-64/b8443.jpg",
+   "source": "Things Fall Apart (1958)"
+  },
+  {
+   "id": "b8444",
+   "t": "Poetry is an act of peace. Peace goes into the making of a poet as flour goes into the making of bread.",
+   "a": "Pablo Neruda",
+   "c": "Calm",
+   "img": "images/batch-64/b8444.jpg",
+   "source": "Memoirs (1974)"
+  },
+  {
+   "id": "b8445",
+   "t": "Energy is eternal delight.",
+   "a": "William Blake",
+   "c": "Life",
+   "img": "images/batch-64/b8445.jpg",
+   "source": "The Marriage of Heaven and Hell (1790-1793)"
+  },
+  {
+   "id": "b8446",
+   "t": "Freedom is the source from which all significations and all values spring.",
+   "a": "Simone de Beauvoir",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8446.jpg",
+   "source": "The Ethics of Ambiguity (1947)"
+  },
+  {
+   "id": "b8447",
+   "t": "Most human beings have an almost infinite capacity for taking things for granted.",
+   "a": "Aldous Huxley",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8447.jpg",
+   "source": "\"Variations on a Philosopher\", Themes and Variations (1950)"
+  },
+  {
+   "id": "b8448",
+   "t": "What man actually needs is not a tensionless state but rather the striving and struggling for some goal worthy of him.",
+   "a": "Viktor Frankl",
+   "c": "Life",
+   "img": "images/batch-64/b8448.jpg",
+   "source": "Man's Search for Meaning (1946)"
+  },
+  {
+   "id": "b8449",
+   "t": "Each man's life represents a road toward himself, an attempt at such a road, the intimation of a path.",
+   "a": "Hermann Hesse",
+   "c": "Life",
+   "img": "images/batch-64/b8449.jpg",
+   "source": "Demian (1919)"
+  },
+  {
+   "id": "b8450",
+   "t": "You see, but you do not observe. The distinction is clear.",
+   "a": "Arthur Conan Doyle",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8450.jpg",
+   "source": "\"A Scandal in Bohemia\" (1891)"
+  },
+  {
+   "id": "b8451",
+   "t": "Now is no time to think of what you do not have. Think of what you can do with what there is.",
+   "a": "Ernest Hemingway",
+   "c": "Action",
+   "img": "images/batch-64/b8451.jpg",
+   "source": "The Old Man and the Sea (1952)"
+  },
+  {
+   "id": "b8452",
+   "t": "A man is known by the company he keeps.",
+   "a": "Aesop",
+   "c": "Friendship",
+   "img": "images/batch-64/b8452.jpg",
+   "source": "\"The Ass and His Purchaser\", Aesop's Fables"
+  },
+  {
+   "id": "b8453",
+   "t": "Strength is the outcome of need; security sets a premium on feebleness.",
+   "a": "H. G. Wells",
+   "c": "Courage",
+   "img": "images/batch-64/b8453.jpg",
+   "source": "The Time Machine (1895)"
+  },
+  {
+   "id": "b8454",
+   "t": "I like large parties. They're so intimate. At small parties there isn't any privacy.",
+   "a": "F. Scott Fitzgerald",
+   "c": "Happiness",
+   "img": "images/batch-64/b8454.jpg",
+   "source": "The Great Gatsby (1925)"
+  },
+  {
+   "id": "b8455",
+   "t": "Silence more musical than any song.",
+   "a": "Christina Rossetti",
+   "c": "Calm",
+   "img": "images/batch-64/b8455.jpg",
+   "source": "\"Rest\", Goblin Market and Other Poems (1862)"
+  },
+  {
+   "id": "b8456",
+   "t": "Promote then, as an object of primary importance, institutions for the general diffusion of knowledge.",
+   "a": "George Washington",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8456.jpg",
+   "source": "Farewell Address (1796)"
+  },
+  {
+   "id": "b8457",
+   "t": "All Gaul is divided into three parts.",
+   "a": "Julius Caesar",
+   "c": "Life",
+   "img": "images/batch-64/b8457.jpg",
+   "source": "Commentaries on the Gallic War, Book 1"
+  },
+  {
+   "id": "b8458",
+   "t": "It is better to prevent crimes than to punish them.",
+   "a": "Catherine the Great",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8458.jpg",
+   "source": "Nakaz (Instruction to the Legislative Commission, 1767)"
+  },
+  {
+   "id": "b8459",
+   "t": "Business is going to change more in the next ten years than it has in the last fifty.",
+   "a": "Bill Gates",
+   "c": "Success",
+   "img": "images/batch-64/b8459.jpg",
+   "source": "Business @ the Speed of Thought (1999)"
+  },
+  {
+   "id": "b8460",
+   "t": "I could either watch it happen, or be part of it.",
+   "a": "Elon Musk",
+   "c": "Action",
+   "img": "images/batch-64/b8460.jpg",
+   "source": "Conversation: Elon Musk, Wired Science interview (2007)"
+  },
+  {
+   "id": "b8461",
+   "t": "Given a ten percent chance of a 100 times payoff, you should take that bet every time.",
+   "a": "Jeff Bezos",
+   "c": "Success",
+   "img": "images/batch-64/b8461.jpg",
+   "source": "Amazon 2015 Letter to Shareholders"
+  },
+  {
+   "id": "b8462",
+   "t": "I don't think of work as work and play as play. It's all living.",
+   "a": "Richard Branson",
+   "c": "Happiness",
+   "img": "images/batch-64/b8462.jpg",
+   "source": "Losing My Virginity (1998)"
+  },
+  {
+   "id": "b8463",
+   "t": "The great successes of life are made by concentration.",
+   "a": "Andrew Carnegie",
+   "c": "Success",
+   "img": "images/batch-64/b8463.jpg",
+   "source": "\"How to Succeed in Life\", The Pittsburgh Bulletin (1903)"
+  },
+  {
+   "id": "b8464",
+   "t": "We are to admit no more causes of natural things than such as are both true and sufficient to explain their appearances.",
+   "a": "Isaac Newton",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8464.jpg",
+   "source": "Philosophiae Naturalis Principia Mathematica, Book III, Rules of Reasoning in Philosophy, Rule I"
+  },
+  {
+   "id": "b8465",
+   "t": "Sympathy beyond the confines of man, that is, humanity to the lower animals, seems to be one of the latest moral acquisitions.",
+   "a": "Charles Darwin",
+   "c": "Life",
+   "img": "images/batch-64/b8465.jpg",
+   "source": "The Descent of Man (1871)"
+  },
+  {
+   "id": "b8466",
+   "t": "It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better.",
+   "a": "Theodore Roosevelt",
+   "c": "Courage",
+   "img": "images/batch-64/b8466.jpg",
+   "source": "Citizenship in a Republic, speech at the Sorbonne, Paris, 23 April 1910"
+  },
+  {
+   "id": "b8467",
+   "t": "Let us never negotiate out of fear. But let us never fear to negotiate.",
+   "a": "John F. Kennedy",
+   "c": "Courage",
+   "img": "images/batch-64/b8467.jpg",
+   "source": "Inaugural Address, 20 January 1961"
+  },
+  {
+   "id": "b8468",
+   "t": "Indeed the safest road to Hell is the gradual one—the gentle slope, soft underfoot, without sudden turnings, without milestones, without signposts.",
+   "a": "C. S. Lewis",
+   "c": "Habits",
+   "img": "images/batch-64/b8468.jpg",
+   "source": "The Screwtape Letters (1942), Letter 12"
+  },
+  {
+   "id": "b8469",
+   "t": "The Earth is a very small stage in a vast cosmic arena.",
+   "a": "Carl Sagan",
+   "c": "Life",
+   "img": "images/batch-64/b8469.jpg",
+   "source": "Pale Blue Dot: A Vision of the Human Future in Space (1994)"
+  },
+  {
+   "id": "b8470",
+   "t": "One of the luckiest things that can happen to you in life is to have a happy childhood.",
+   "a": "Agatha Christie",
+   "c": "Happiness",
+   "img": "images/batch-64/b8470.jpg",
+   "source": "An Autobiography (1977)"
+  },
+  {
+   "id": "b8471",
+   "t": "The secret of happiness is this: let your interests be as wide as possible, and let your reactions to the things and persons that interest you be as far as possible friendly rather than hostile.",
+   "a": "Bertrand Russell",
+   "c": "Happiness",
+   "img": "images/batch-64/b8471.jpg",
+   "source": "The Conquest of Happiness (1930)"
+  },
+  {
+   "id": "b8472",
+   "t": "Preparation, I have often said, is rightly two-thirds of any venture.",
+   "a": "Amelia Earhart",
+   "c": "Habits",
+   "img": "images/batch-64/b8472.jpg",
+   "source": "Last Flight (1937)"
+  },
+  {
+   "id": "b8473",
+   "t": "Failure is only the opportunity more intelligently to begin again.",
+   "a": "Henry Ford",
+   "c": "Success",
+   "img": "images/batch-64/b8473.jpg",
+   "source": "My Life and Work (1922), with Samuel Crowther"
+  },
+  {
+   "id": "b8474",
+   "t": "Not even the best of artists has any conception that a single marble block does not contain within its excess, and that is only attained by the hand that obeys the intellect.",
+   "a": "Michelangelo",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8474.jpg",
+   "source": "Sonnet, Poem 151 (c. 1538-1544)"
+  },
+  {
+   "id": "b8475",
+   "t": "But already my desire and will were turned, like a wheel evenly moved, by the Love that moves the sun and the other stars.",
+   "a": "Dante Alighieri",
+   "c": "Love",
+   "img": "images/batch-64/b8475.jpg",
+   "source": "The Divine Comedy, Paradiso, Canto XXXIII"
+  },
+  {
+   "id": "b8476",
+   "t": "It is impossible to live a pleasant life without living wisely and well and justly, and it is impossible to live wisely and well and justly without living pleasantly.",
+   "a": "Epicurus",
+   "c": "Wisdom",
+   "img": "images/batch-64/b8476.jpg",
+   "source": "Principal Doctrines, 5"
+  },
+  {
+   "id": "b8477",
+   "t": "To this day I believe we are here on the planet Earth to live, grow up and do what we can to make this world a better place for all people to enjoy freedom.",
+   "a": "Rosa Parks",
+   "c": "Life",
+   "img": "images/batch-64/b8477.jpg",
+   "source": "Reflection on the meaning of life, LIFE magazine, December 1988"
+  },
+  {
+   "id": "b8478",
+   "t": "The least I can do is speak out for the hundreds of chimpanzees who, right now, sit hunched, miserable and without hope, staring out with dead eyes from their metal prisons. They cannot speak for themselves.",
+   "a": "Jane Goodall",
+   "c": "Courage",
+   "img": "images/batch-64/b8478.jpg",
+   "source": "Jane Goodall: 40 Years at Gombe (1999)"
+  }
+ ],
+ "authors": {
+  "Aesop": {
+   "born": "620 BC",
+   "died": "564 BC",
+   "role": "Fabulist",
+   "bio": "Aesop was a storyteller of ancient Greece, traditionally said to have been an enslaved man who won freedom through his wit. The animal fables credited to him, such as The Tortoise and the Hare, have taught moral lessons for over two millennia."
+  },
+  "Agatha Christie": {
+   "born": "1890",
+   "died": "1976",
+   "role": "Novelist",
+   "bio": "English crime writer and the best-selling fiction author of all time. She created the detectives Hercule Poirot and Miss Marple, and wrote The Mousetrap, the world's longest-running play."
+  },
+  "Alan Turing": {
+   "born": "1912",
+   "died": "1954",
+   "role": "Mathematician",
+   "bio": "English mathematician and father of computer science; cracked the Enigma code in WWII.",
+   "credit": "Elliott & Fry, Public domain"
+  },
+  "Aldous Huxley": {
+   "born": "1894",
+   "died": "1963",
+   "role": "Novelist & Essayist",
+   "bio": "English writer best known for the dystopian novel Brave New World (1932). He later explored mysticism and psychedelics in works such as The Doors of Perception (1954)."
+  },
+  "Amelia Earhart": {
+   "born": "1897",
+   "died": "1937",
+   "role": "Aviator",
+   "bio": "American aviation pioneer and the first woman to fly solo nonstop across the Atlantic Ocean, in 1932. She disappeared over the Pacific in 1937 while attempting to circumnavigate the globe."
+  },
+  "Andrew Carnegie": {
+   "born": "1835",
+   "died": "1919",
+   "role": "Industrialist and philanthropist",
+   "bio": "Scottish-American steel magnate Andrew Carnegie built Carnegie Steel into the largest steel empire of the nineteenth century. After selling his company in 1901, he devoted his fortune to philanthropy, funding some 2,500 public libraries and preaching his 'Gospel of Wealth'."
+  },
+  "Antoine de Saint-Exupéry": {
+   "born": "1900",
+   "died": "1944",
+   "role": "Writer",
+   "bio": "French writer and pioneering aviator, author of The Little Prince.",
+   "credit": "Unknown author, Public domain"
+  },
+  "Arthur Conan Doyle": {
+   "born": "1859",
+   "died": "1930",
+   "role": "Writer",
+   "bio": "Scottish writer, creator of Sherlock Holmes.",
+   "credit": "The Library of Congress, Public domain"
+  },
+  "Barack Obama": {
+   "born": "1961",
+   "role": "U.S. President",
+   "bio": "44th president of the United States (2009-2017), the first African American to hold the office; Nobel Peace Prize 2009.",
+   "credit": "Pete Souza, Public domain"
+  },
+  "Bertrand Russell": {
+   "born": "1872",
+   "died": "1970",
+   "role": "Philosopher & Mathematician",
+   "bio": "British philosopher, logician and social critic, co-author of Principia Mathematica. He won the Nobel Prize in Literature in 1950 and wrote the popular History of Western Philosophy."
+  },
+  "Bill Gates": {
+   "born": "1955",
+   "role": "Co-founder of Microsoft",
+   "bio": "Bill Gates co-founded Microsoft in 1975 and built the software that powered the personal computer revolution, leading the company for 25 years. He later devoted himself to philanthropy, co-founding the Gates Foundation, one of the world's largest charitable organisations."
+  },
+  "C. S. Lewis": {
+   "born": "1898",
+   "died": "1963",
+   "role": "Writer and scholar",
+   "bio": "C. S. Lewis was an Irish-born scholar and writer at Oxford, author of The Chronicles of Narnia, Mere Christianity and The Screwtape Letters. A close friend of Tolkien, he moved from atheism to Christianity and became one of its most popular modern interpreters."
+  },
+  "Carl Sagan": {
+   "born": "1934",
+   "died": "1996",
+   "role": "Astronomer & Science Communicator",
+   "bio": "American astronomer and beloved science communicator. His television series Cosmos (1980) and books such as Pale Blue Dot brought astronomy to a worldwide audience."
+  },
+  "Catherine the Great": {
+   "born": "1729",
+   "died": "1796",
+   "role": "Empress of Russia",
+   "bio": "Born a German princess, Catherine seized the Russian throne in 1762 and reigned for 34 years. An Enlightenment correspondent of Voltaire and Diderot, she expanded Russia's borders and modernised its administration, arts and culture."
+  },
+  "Chanakya": {
+   "born": "c. 375 BCE",
+   "died": "c. 283 BCE",
+   "role": "Philosopher and royal advisor",
+   "bio": "Ancient Indian philosopher and economist, author of the Arthashastra and advisor to Chandragupta Maurya.",
+   "credit": "Artistic depiction of Chanakya, Public domain"
+  },
+  "Charles Darwin": {
+   "born": "1809",
+   "died": "1882",
+   "role": "Naturalist",
+   "bio": "Charles Darwin was an English naturalist whose theory of evolution by natural selection, set out in On the Origin of Species in 1859, revolutionised biology. He developed his ideas over two decades after his voyage aboard HMS Beagle around the world.",
+   "credit": "Julia Margaret Cameron / Adam Cuerden, Public domain"
+  },
+  "Chinua Achebe": {
+   "born": "1930",
+   "died": "2013",
+   "role": "Novelist",
+   "bio": "Nigerian novelist best known for Things Fall Apart (1958), a landmark of African literature.",
+   "credit": "Chinua Achebe in Lagos, Nigeria, 1966, Public domain"
+  },
+  "Christina Rossetti": {
+   "born": "1830",
+   "died": "1894",
+   "role": "Poet",
+   "bio": "Christina Rossetti was an English poet of Italian descent, sister of the Pre-Raphaelite artist Dante Gabriel Rossetti, for whom she modelled. Her collection Goblin Market and Other Poems (1862) established her reputation, and her devotional verse and the carol 'In the Bleak Midwinter' kept her famous after her death. Long underrated, she is now regarded as one of the finest Victorian poets."
+  },
+  "Dante Alighieri": {
+   "born": "1265",
+   "died": "1321",
+   "role": "Poet",
+   "bio": "Italian poet, author of the Divine Comedy, a cornerstone of world literature.",
+   "credit": "After Sandro Botticelli, Public domain"
+  },
+  "Elon Musk": {
+   "born": "1971",
+   "role": "Entrepreneur, CEO of Tesla and SpaceX",
+   "bio": "South African-born entrepreneur Elon Musk co-founded PayPal before building Tesla into the world's leading electric carmaker and SpaceX into a pioneer of reusable rockets. Known for audacious goals, from colonising Mars to brain-computer interfaces, he is among the world's wealthiest people."
+  },
+  "Epicurus": {
+   "born": "341 BC",
+   "died": "270 BC",
+   "role": "Philosopher",
+   "bio": "Epicurus was a Greek philosopher who founded a school in Athens known as the Garden. He taught that pleasure, rightly understood as freedom from pain and fear, comes from friendship, simplicity and philosophy rather than luxury."
+  },
+  "Ernest Hemingway": {
+   "born": "1899",
+   "died": "1961",
+   "role": "Novelist, Nobel laureate",
+   "bio": "American novelist known for The Old Man and the Sea and A Farewell to Arms; Nobel Prize in Literature 1954.",
+   "credit": "Not specified, owned by John F. Kennedy library, Public domain"
+  },
+  "F. Scott Fitzgerald": {
+   "born": "1896",
+   "died": "1940",
+   "role": "Novelist of the Jazz Age",
+   "bio": "Francis Scott Key Fitzgerald was an American novelist whose masterpiece The Great Gatsby (1925) became the defining portrait of the Jazz Age and is now ranked among the greatest American novels. His other works include This Side of Paradise (1920) and Tender Is the Night (1934). He died in Hollywood at 44, believing himself a failure, shortly before Gatsby's posthumous canonization."
+  },
+  "George Orwell": {
+   "bio": "George Orwell (born Eric Arthur Blair) was an English novelist, essayist and critic. His dystopian novel Nineteen Eighty-Four and the allegory Animal Farm made terms like 'Big Brother' and 'thoughtcrime' part of the language.",
+   "born": "1903",
+   "died": "1950",
+   "role": "Novelist and essayist",
+   "credit": "Press photo, Public domain"
+  },
+  "George Washington": {
+   "born": "1732",
+   "died": "1799",
+   "role": "First President of the United States",
+   "bio": "George Washington commanded the Continental Army during the American Revolutionary War and presided over the Constitutional Convention of 1787. He served as the first President of the United States from 1789 to 1797, setting enduring precedents for the office. He is remembered as the Father of His Country."
+  },
+  "H. G. Wells": {
+   "born": "1866",
+   "died": "1946",
+   "role": "Novelist and historian",
+   "bio": "Herbert George Wells was an English writer who pioneered science fiction with The Time Machine (1895), The Invisible Man (1897), The War of the Worlds (1898) and The First Men in the Moon (1901), imagining time travel, invasion and spaceflight decades ahead of reality. He was also a prolific social commentator whose Outline of History (1920) became a bestseller. Nominated for the Nobel Prize in Literature four times, he is often called the father of science fiction."
+  },
+  "Henry Ford": {
+   "bio": "Henry Ford was an American industrialist who founded the Ford Motor Company and revolutionized manufacturing with the moving assembly line. His Model T made the automobile affordable for ordinary families.",
+   "born": "1863",
+   "died": "1947",
+   "role": "Industrialist",
+   "credit": "Fred Hartsook, Public domain"
+  },
+  "Hermann Hesse": {
+   "bio": "Hermann Hesse was a German-Swiss novelist and poet whose works explore self-discovery and spirituality, including Siddhartha, Steppenwolf and The Glass Bead Game. He received the Nobel Prize in Literature in 1946.",
+   "born": "1877",
+   "died": "1962",
+   "role": "Novelist and poet",
+   "credit": "Unknown author, CC BY-SA 3.0 nl"
+  },
+  "Immanuel Kant": {
+   "born": "1724",
+   "died": "1804",
+   "role": "Philosopher",
+   "bio": "Immanuel Kant was a German philosopher whose Critique of Pure Reason reshaped modern philosophy by examining the limits of human knowledge. His moral philosophy grounded duty in reason and human dignity, and his essays championed enlightenment and perpetual peace.",
+   "credit": "J. L. Raab, after a painting by Döbler, Public domain"
+  },
+  "Isaac Newton": {
+   "born": "1643",
+   "died": "1727",
+   "role": "Physicist",
+   "bio": "English physicist and mathematician who formulated the laws of motion and universal gravitation.",
+   "credit": "Godfrey Kneller, Public domain"
+  },
+  "J.K. Rowling": {
+   "born": "1965",
+   "role": "Author",
+   "bio": "British author (1965– ), creator of Harry Potter.",
+   "credit": "Daniel Ogren, CC BY 2.0"
+  },
+  "J.R.R. Tolkien": {
+   "born": "1892",
+   "died": "1973",
+   "role": "Writer",
+   "bio": "English writer (1892–1973), author of The Lord of the Rings.",
+   "credit": "Unknown photo studio commissioned by Tolkien's students 1925/6, Public domain"
+  },
+  "James Baldwin": {
+   "born": "1924",
+   "died": "1987",
+   "role": "Writer",
+   "bio": "American writer known for Go Tell It on the Mountain and the essay collection Notes of a Native Son.",
+   "credit": "Portrait by Allan Warren, CC BY-SA 3.0"
+  },
+  "James Joyce": {
+   "born": "1882",
+   "died": "1941",
+   "role": "Writer",
+   "bio": "Irish novelist, author of Ulysses, a landmark of modernist literature.",
+   "credit": "Alex Ehrenzweig, Public domain"
+  },
+  "Jane Goodall": {
+   "born": "1934",
+   "role": "Primatologist and conservationist",
+   "bio": "Jane Goodall is an English primatologist who began studying wild chimpanzees at Gombe Stream National Park, Tanzania, in 1960, and overturned science's understanding of tool use and animal emotion. She founded the Jane Goodall Institute in 1977 and the youth program Roots & Shoots in 1991. Named a UN Messenger of Peace, she has spent decades campaigning for animal welfare and environmental protection."
+  },
+  "Jeff Bezos": {
+   "born": "1964",
+   "role": "Founder of Amazon",
+   "bio": "Jeff Bezos founded Amazon in 1994 as an online bookstore and grew it into one of the world's most valuable companies, reshaping retail and cloud computing along the way. He stepped down as CEO in 2021 and also founded the spaceflight company Blue Origin."
+  },
+  "John F. Kennedy": {
+   "born": "1917",
+   "died": "1963",
+   "role": "U.S. President",
+   "bio": "35th president of the United States (1961-1963), assassinated in Dallas.",
+   "credit": "Cecil W. Stoughton, Public domain"
+  },
+  "John Stuart Mill": {
+   "born": "1806",
+   "died": "1873",
+   "role": "Philosopher and economist",
+   "bio": "John Stuart Mill was an English philosopher and political economist, the most influential liberal thinker of the 19th century. On Liberty defended individual freedom against social coercion, and his Autobiography candidly records his extraordinary education and mental crisis.",
+   "credit": "Portrait of John Stuart Mill, Public domain"
+  },
+  "José Rizal": {
+   "born": "1861",
+   "died": "1896",
+   "role": "Writer and reformer",
+   "bio": "Filipino nationalist whose novels Noli Me Tangere and El Filibusterismo inspired the Philippine independence movement.",
+   "credit": "PhiliptheNumber1, Public domain"
+  },
+  "Julius Caesar": {
+   "born": "100 BC",
+   "died": "44 BC",
+   "role": "Roman general and statesman",
+   "bio": "Gaius Julius Caesar was a Roman general and statesman whose conquest of Gaul extended Rome's power to the Rhine and the English Channel. As dictator he reformed the calendar and the state before his assassination on the Ides of March, 44 BC. His commentaries on the Gallic Wars remain classics of Latin prose."
+  },
+  "Langston Hughes": {
+   "born": "1901",
+   "died": "1967",
+   "role": "Poet",
+   "bio": "American poet and a leading figure of the Harlem Renaissance.",
+   "credit": "Carl Van Vechten, Public domain"
+  },
+  "Malala Yousafzai": {
+   "born": "1997",
+   "role": "Education activist",
+   "bio": "Pakistani activist for girls' education; the youngest Nobel Prize laureate (2014) after surviving a Taliban assassination attempt.",
+   "credit": "DFID - UK Department for International Development, CC BY 2.0"
+  },
+  "Mary Wollstonecraft": {
+   "bio": "Mary Wollstonecraft was an English writer and advocate of women's rights, best known for A Vindication of the Rights of Woman (1792). She argued that women are not naturally inferior to men but appear so because of a lack of education. She was the mother of Frankenstein author Mary Shelley.",
+   "born": "1759",
+   "died": "1797",
+   "role": "Writer and women's rights advocate",
+   "credit": "Portrait, Tate collection, Public domain"
+  },
+  "Michelangelo": {
+   "born": "1475",
+   "died": "1564",
+   "role": "Artist and sculptor",
+   "bio": "Michelangelo Buonarroti was an Italian Renaissance sculptor, painter and architect regarded as one of the greatest artists in history. He carved the David and the Pietà and painted the ceiling of the Sistine Chapel in Rome."
+  },
+  "Pablo Neruda": {
+   "born": "1904",
+   "died": "1973",
+   "role": "Poet and diplomat",
+   "bio": "Chilean poet and diplomat, winner of the Nobel Prize in Literature (1971), celebrated for Twenty Love Poems and the Song of Despair and the epic Canto General. His verses of love, nature and political hope are recited across the Spanish-speaking world.",
+   "credit": "Three-quarter face portrait, 1963, Public domain"
+  },
+  "Paulo Coelho": {
+   "born": "1947",
+   "role": "Novelist",
+   "bio": "Brazilian lyricist and novelist whose novel The Alchemist became one of the best-selling books in history, translated into dozens of languages. His fables about following one's dreams have inspired readers on every continent."
+  },
+  "Ratan Tata": {
+   "born": "1937",
+   "died": "2024",
+   "role": "Industrialist, chairman emeritus of Tata Sons",
+   "bio": "Chairman of Tata Sons for more than two decades, Ratan Tata transformed the Tata group into a global conglomerate with acquisitions such as Tetley, Corus and Jaguar Land Rover. Revered in India for his integrity and philanthropy, he also championed the Tata Nano, the world's cheapest car."
+  },
+  "Richard Branson": {
+   "born": "1950",
+   "role": "Founder of the Virgin Group",
+   "bio": "British entrepreneur Richard Branson founded the Virgin brand with a mail-order record business in 1970 and expanded it into airlines, telecoms, hotels and space tourism. A flamboyant risk-taker, he has set world records in ballooning and flew to the edge of space aboard his own Virgin Galactic craft in 2021."
+  },
+  "Robert Frost": {
+   "born": "1874",
+   "died": "1963",
+   "role": "Poet",
+   "bio": "American poet known for depictions of New England rural life; four-time Pulitzer Prize winner.",
+   "credit": "Unknown author at the source., Public domain"
+  },
+  "Rosa Parks": {
+   "born": "1913",
+   "died": "2005",
+   "role": "Civil rights activist",
+   "bio": "A seamstress and NAACP activist in Montgomery, Alabama, Rosa Parks refused to surrender her bus seat to a white passenger on 1 December 1955. Her arrest sparked the 381-day Montgomery bus boycott and made her an enduring icon of the American civil rights movement."
+  },
+  "Sachin Tendulkar": {
+   "born": "1973",
+   "role": "Cricketer",
+   "bio": "Indian cricket icon widely regarded as one of the greatest batsmen in history, scoring 100 international centuries across a 24-year career. He debuted for India at just 16 in 1989 and retired in 2013 after a record 200 Test matches, carrying the hopes of a billion fans.",
+   "credit": "Sachin Tendulkar batting, CC BY 2.0"
+  },
+  "Serena Williams": {
+   "born": "1981",
+   "role": "Tennis champion",
+   "bio": "American tennis legend who won 23 Grand Slam singles titles, the most in the Open Era, along with four Olympic gold medals. Born in Saginaw, Michigan, and raised in Compton, California, she dominated women's tennis for over two decades and became a successful businesswoman and advocate for women."
+  },
+  "Simone de Beauvoir": {
+   "born": "1908",
+   "died": "1986",
+   "role": "Writer",
+   "bio": "French writer and existentialist philosopher, author of The Second Sex.",
+   "credit": "Moshe Milner, CC BY-SA 3.0"
+  },
+  "Theodore Roosevelt": {
+   "born": "1858",
+   "died": "1919",
+   "role": "U.S. President",
+   "bio": "26th president of the United States (1901-1909); Nobel Peace Prize laureate 1906.",
+   "credit": "Unknown authorUnknown author, Public domain"
+  },
+  "Thomas Paine": {
+   "born": "1737",
+   "died": "1809",
+   "role": "Political writer",
+   "bio": "Thomas Paine was an English-born political writer whose pamphlet Common Sense in 1776 galvanised the American Revolution. His Rights of Man defended the French Revolution against Burke, and his works made him one of the most influential pamphleteers in history."
+  },
+  "Toni Morrison": {
+   "born": "1931",
+   "died": "2019",
+   "role": "Novelist, Nobel laureate",
+   "bio": "American novelist known for Beloved and Song of Solomon; Nobel Prize in Literature 1993.",
+   "credit": "Author portrait from the first edition of The Bluest Eye, Public domain"
+  },
+  "Viktor Frankl": {
+   "born": "1905",
+   "died": "1997",
+   "role": "Austrian psychiatrist and author",
+   "bio": "Viktor Frankl was an Austrian psychiatrist and Holocaust survivor who founded logotherapy, a form of psychotherapy centred on the search for meaning. His book Man's Search for Meaning (1946), drawn from his experiences in Nazi concentration camps, has sold millions of copies worldwide."
+  },
+  "William Blake": {
+   "born": "1757",
+   "died": "1827",
+   "role": "English poet and artist",
+   "bio": "William Blake was an English poet, painter and printmaker whose illuminated books, including Songs of Innocence and of Experience and The Marriage of Heaven and Hell, were largely unrecognised in his lifetime. He is now considered a seminal figure of Romantic poetry and visual art.",
+   "credit": "Portrait by Thomas Phillips, Public domain"
+  },
+  "William Wordsworth": {
+   "born": "1770",
+   "died": "1850",
+   "role": "Romantic poet and Poet Laureate",
+   "bio": "William Wordsworth was an English poet who, with Samuel Taylor Coleridge, launched the Romantic movement with their joint Lyrical Ballads (1798), arguing for poetry in the language of common life. Living in the Lake District, he wrote beloved lyrics such as 'I Wandered Lonely as a Cloud' and the autobiographical epic The Prelude, published after his death. He served as Poet Laureate from 1843 until his death in 1850."
+  },
+  "Zhuangzi": {
+   "born": "369 BC",
+   "died": "286 BC",
+   "role": "Philosopher",
+   "bio": "Zhuangzi was a Chinese Taoist philosopher of the Warring States period, second only to Lao Tzu in the Taoist tradition. His book, the Zhuangzi, mixes parables, dialogues, and dreams to argue for freedom from convention and care."
+  }
+ }
+}
